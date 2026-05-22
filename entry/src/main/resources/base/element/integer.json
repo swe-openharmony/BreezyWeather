@@ -1,0 +1,8 @@
+{
+  "integer": [
+    {
+      "name": "design_snackbar_text_max_lines",
+      "value": 2
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "BreezyWeather"
+    },
+    {
+      "name": "module_desc",
+      "value": "BreezyWeather main module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "BreezyWeather main entry ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "BreezyWeather"
+    },
+    {
+      "name": "pollen_mold",
+      "value": "Mold"
+    },
+    {
+      "name": "settings_color_grey",
+      "value": "Gray"
+    },
+    {
+      "name": "widget_label_show_widget_card",
+      "value": "Background color"
+    },
+    {
+      "name": "widget_label_text_color",
+      "value": "Text color"
+    },
+    {
+      "name": "widget_clock_font_analog",
+      "value": "Analog"
+    },
+    {
+      "name": "humidity_about_description",
+      "value": "Relative humidity, more commonly known just as humidity, is the percentage of water vapor present in the air compared to the maximum amount that the air can hold at a given temperature."
+    },
+    {
+      "name": "permission_location_reason",
+      "value": "Used to provide location-based services."
+    }
+  ]
+}

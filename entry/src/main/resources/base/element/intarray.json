@@ -1,0 +1,53 @@
+{
+  "intarray": [
+    {
+      "name": "wind_strength_colors",
+      "value": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "air_quality_level_colors",
+      "value": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "pollen_level_colors",
+      "value": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "pollen_polleninfo_level_colors",
+      "value": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

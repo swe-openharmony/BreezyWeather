@@ -1,0 +1,4752 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "Weather"
+    },
+    {
+      "name": "module_desc",
+      "value": "BreezyWeather main module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "BreezyWeather main entry ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "BreezyWeather"
+    },
+    {
+      "name": "sp_widget_day_setting",
+      "value": "widget_day_setting"
+    },
+    {
+      "name": "sp_widget_week_setting",
+      "value": "widget_week_setting"
+    },
+    {
+      "name": "sp_widget_day_week_setting",
+      "value": "widget_day_week_setting"
+    },
+    {
+      "name": "sp_widget_clock_day_horizontal_setting",
+      "value": "widget_clock_day_horizontal_setting"
+    },
+    {
+      "name": "sp_widget_clock_day_details_setting",
+      "value": "widget_clock_day_details_setting"
+    },
+    {
+      "name": "sp_widget_clock_day_vertical_setting",
+      "value": "widget_clock_day_vertical_setting"
+    },
+    {
+      "name": "sp_widget_clock_day_week_setting",
+      "value": "widget_clock_day_week_setting"
+    },
+    {
+      "name": "sp_widget_text_setting",
+      "value": "widget_text_setting"
+    },
+    {
+      "name": "sp_widget_daily_trend_setting",
+      "value": "widget_daily_trend_setting"
+    },
+    {
+      "name": "sp_widget_hourly_trend_setting",
+      "value": "widget_hourly_trend_setting"
+    },
+    {
+      "name": "sp_widget_multi_city",
+      "value": "widget_multi_city"
+    },
+    {
+      "name": "key_view_type",
+      "value": "view_type"
+    },
+    {
+      "name": "key_card_style",
+      "value": "card_style"
+    },
+    {
+      "name": "key_card_alpha",
+      "value": "card_alpha_1"
+    },
+    {
+      "name": "key_hide_subtitle",
+      "value": "hide_refresh_time"
+    },
+    {
+      "name": "key_subtitle_data",
+      "value": "subtitle_data"
+    },
+    {
+      "name": "key_text_color",
+      "value": "text_color"
+    },
+    {
+      "name": "key_text_size",
+      "value": "text_size"
+    },
+    {
+      "name": "key_clock_font",
+      "value": "clock_font"
+    },
+    {
+      "name": "key_hide_alternate_calendar",
+      "value": "hide_lunar"
+    },
+    {
+      "name": "key_align_end",
+      "value": "align_end"
+    },
+    {
+      "name": "breezy_weather",
+      "value": "Breezy Weather"
+    },
+    {
+      "name": "forecast",
+      "value": "Forecast"
+    },
+    {
+      "name": "daily_forecast",
+      "value": "Daily forecast"
+    },
+    {
+      "name": "hourly_forecast",
+      "value": "Hourly forecast"
+    },
+    {
+      "name": "current_weather",
+      "value": "Current weather"
+    },
+    {
+      "name": "precipitation_nowcasting",
+      "value": "Precipitation nowcasting"
+    },
+    {
+      "name": "air_quality",
+      "value": "Air quality"
+    },
+    {
+      "name": "air_quality_short",
+      "value": "Air quality"
+    },
+    {
+      "name": "pollen",
+      "value": "Pollen"
+    },
+    {
+      "name": "ephemeris",
+      "value": "Sun & moon"
+    },
+    {
+      "name": "ephemeris_sun",
+      "value": "Sun"
+    },
+    {
+      "name": "ephemeris_moon",
+      "value": "Moon"
+    },
+    {
+      "name": "ephemeris_about",
+      "value": "About rise and set times"
+    },
+    {
+      "name": "ephemeris_about_rise",
+      "value": "The rise time is when the sun or moon fully appears above the horizon."
+    },
+    {
+      "name": "ephemeris_about_set",
+      "value": "The set time is when the sun or moon completely disappears below the horizon."
+    },
+    {
+      "name": "ephemeris_about_dawn",
+      "value": "The dawn is when the first visible light of the day appears before sunrise."
+    },
+    {
+      "name": "ephemeris_about_dusk",
+      "value": "The dusk is the darkest stage of twilight before the last visible light disappears."
+    },
+    {
+      "name": "ephemeris_polar_day",
+      "value": "Polar day"
+    },
+    {
+      "name": "ephemeris_polar_night",
+      "value": "Polar night"
+    },
+    {
+      "name": "clock",
+      "value": "Clock"
+    },
+    {
+      "name": "alert",
+      "value": "Alert"
+    },
+    {
+      "name": "alerts",
+      "value": "Alerts"
+    },
+    {
+      "name": "alerts_to_follow",
+      "value": "Upcoming alerts, tap here to see them."
+    },
+    {
+      "name": "alert_source",
+      "value": "Source: %s"
+    },
+    {
+      "name": "daily_yesterday",
+      "value": "Yesterday"
+    },
+    {
+      "name": "daily_today",
+      "value": "Today"
+    },
+    {
+      "name": "daily_tomorrow",
+      "value": "Tomorrow"
+    },
+    {
+      "name": "daily_yesterday_short",
+      "value": "Yda"
+    },
+    {
+      "name": "daily_today_short",
+      "value": "Today"
+    },
+    {
+      "name": "daily_tomorrow_short",
+      "value": "Tmw"
+    },
+    {
+      "name": "daily_summary",
+      "value": "Daily summary"
+    },
+    {
+      "name": "chart_no_daily_data",
+      "value": "No data available for this day."
+    },
+    {
+      "name": "chart_no_hourly_data",
+      "value": "No hourly data available."
+    },
+    {
+      "name": "chart_not_enough_hourly_data",
+      "value": "Not enough hourly data available to display a chart for this day."
+    },
+    {
+      "name": "chart_average",
+      "value": "Average"
+    },
+    {
+      "name": "chart_maximum_value",
+      "value": "Maximum value"
+    },
+    {
+      "name": "conditions",
+      "value": "Conditions"
+    },
+    {
+      "name": "temperature",
+      "value": "Temperature"
+    },
+    {
+      "name": "temperature_real",
+      "value": "Actual"
+    },
+    {
+      "name": "temperature_real_details",
+      "value": "The actual temperature."
+    },
+    {
+      "name": "temperature_feels_like",
+      "value": "Feels like"
+    },
+    {
+      "name": "temperature_feels_like_with_unit",
+      "value": "Feels like %s"
+    },
+    {
+      "name": "temperature_feels_like_details",
+      "value": "What the temperature feels like, as a result of humidity, wind and/or sunlight."
+    },
+    {
+      "name": "temperature_apparent",
+      "value": "Apparent"
+    },
+    {
+      "name": "temperature_wind_chill",
+      "value": "Wind chill"
+    },
+    {
+      "name": "temperature_degree_day",
+      "value": "Degree day"
+    },
+    {
+      "name": "temperature_degree_day_heating",
+      "value": "Heating degree day"
+    },
+    {
+      "name": "temperature_degree_day_heating_explanation",
+      "value": "Difference between the outside temperature and a reference comfortable temperature used to estimate heating energy requirements"
+    },
+    {
+      "name": "temperature_degree_day_cooling",
+      "value": "Cooling degree day"
+    },
+    {
+      "name": "temperature_degree_day_cooling_explanation",
+      "value": "Difference between the outside temperature and a reference comfortable temperature used to estimate cooling energy requirements"
+    },
+    {
+      "name": "temperature_average_short",
+      "value": "Avg"
+    },
+    {
+      "name": "temperature_normal_short",
+      "value": "Normal"
+    },
+    {
+      "name": "temperature_normals",
+      "value": "Temperature normals"
+    },
+    {
+      "name": "temperature_normals_deviation",
+      "value": "Deviation"
+    },
+    {
+      "name": "temperature_normals_deviation_explanation_maximum",
+      "value": "Deviation from %s average maximum temperature for this location"
+    },
+    {
+      "name": "temperature_normals_deviation_explanation_minimum",
+      "value": "Deviation from %s average minimum temperature for this location"
+    },
+    {
+      "name": "precipitation",
+      "value": "Precipitation"
+    },
+    {
+      "name": "precipitation_total_day",
+      "value": "Daytime precipitation"
+    },
+    {
+      "name": "precipitation_total_night",
+      "value": "Nighttime precipitation"
+    },
+    {
+      "name": "precipitation_probability",
+      "value": "Precipitation probability"
+    },
+    {
+      "name": "precipitation_duration",
+      "value": "Precipitation duration"
+    },
+    {
+      "name": "precipitation_thunderstorm",
+      "value": "Thunderstorm"
+    },
+    {
+      "name": "precipitation_rain",
+      "value": "Rain"
+    },
+    {
+      "name": "precipitation_rain_total_day",
+      "value": "Daytime rain"
+    },
+    {
+      "name": "precipitation_rain_total_night",
+      "value": "Nighttime rain"
+    },
+    {
+      "name": "precipitation_snow",
+      "value": "Snow"
+    },
+    {
+      "name": "precipitation_snow_total_day",
+      "value": "Daytime snow"
+    },
+    {
+      "name": "precipitation_snow_total_night",
+      "value": "Nighttime snow"
+    },
+    {
+      "name": "precipitation_ice",
+      "value": "Ice"
+    },
+    {
+      "name": "precipitation_intensity_light",
+      "value": "Light"
+    },
+    {
+      "name": "precipitation_intensity_medium",
+      "value": "Medium"
+    },
+    {
+      "name": "precipitation_intensity_heavy",
+      "value": "Heavy"
+    },
+    {
+      "name": "precipitation_none",
+      "value": "No precipitation"
+    },
+    {
+      "name": "precipitation_between_time",
+      "value": "Precipitation from %1$s to %2$s"
+    },
+    {
+      "name": "wind",
+      "value": "Wind"
+    },
+    {
+      "name": "wind_speed_about",
+      "value": "About wind speed and gusts"
+    },
+    {
+      "name": "wind_speed_about_description",
+      "value": "Wind speed is measured by averaging wind speeds over a period of time. Gusts are sudden bursts of wind typically lasting under 20 seconds."
+    },
+    {
+      "name": "wind_gusts_short",
+      "value": "Gusts"
+    },
+    {
+      "name": "wind_origin",
+      "value": "From %s"
+    },
+    {
+      "name": "wind_direction_variable",
+      "value": "Variable"
+    },
+    {
+      "name": "wind_direction_N",
+      "value": "North"
+    },
+    {
+      "name": "wind_direction_NE",
+      "value": "North East"
+    },
+    {
+      "name": "wind_direction_E",
+      "value": "East"
+    },
+    {
+      "name": "wind_direction_SE",
+      "value": "South East"
+    },
+    {
+      "name": "wind_direction_S",
+      "value": "South"
+    },
+    {
+      "name": "wind_direction_SW",
+      "value": "South West"
+    },
+    {
+      "name": "wind_direction_W",
+      "value": "West"
+    },
+    {
+      "name": "wind_direction_NW",
+      "value": "North West"
+    },
+    {
+      "name": "wind_direction_N_short",
+      "value": "N"
+    },
+    {
+      "name": "wind_direction_NE_short",
+      "value": "NE"
+    },
+    {
+      "name": "wind_direction_E_short",
+      "value": "E"
+    },
+    {
+      "name": "wind_direction_SE_short",
+      "value": "SE"
+    },
+    {
+      "name": "wind_direction_S_short",
+      "value": "S"
+    },
+    {
+      "name": "wind_direction_SW_short",
+      "value": "SW"
+    },
+    {
+      "name": "wind_direction_W_short",
+      "value": "W"
+    },
+    {
+      "name": "wind_direction_NW_short",
+      "value": "NW"
+    },
+    {
+      "name": "wind_strength_scale_description",
+      "value": "@string/label_description"
+    },
+    {
+      "name": "wind_strength_scale",
+      "value": "Beaufort scale"
+    },
+    {
+      "name": "wind_strength_0",
+      "value": "Calm"
+    },
+    {
+      "name": "wind_strength_1",
+      "value": "Light air"
+    },
+    {
+      "name": "wind_strength_2",
+      "value": "Light breeze"
+    },
+    {
+      "name": "wind_strength_3",
+      "value": "Gentle breeze"
+    },
+    {
+      "name": "wind_strength_4",
+      "value": "Moderate breeze"
+    },
+    {
+      "name": "wind_strength_5",
+      "value": "Fresh breeze"
+    },
+    {
+      "name": "wind_strength_6",
+      "value": "Strong breeze"
+    },
+    {
+      "name": "wind_strength_7",
+      "value": "Moderate gale"
+    },
+    {
+      "name": "wind_strength_8",
+      "value": "Gale"
+    },
+    {
+      "name": "wind_strength_9",
+      "value": "Strong gale"
+    },
+    {
+      "name": "wind_strength_10",
+      "value": "Storm"
+    },
+    {
+      "name": "wind_strength_11",
+      "value": "Violent storm"
+    },
+    {
+      "name": "wind_strength_12",
+      "value": "Hurricane-force"
+    },
+    {
+      "name": "uv_index",
+      "value": "UV index"
+    },
+    {
+      "name": "uv_index_short",
+      "value": "UV index"
+    },
+    {
+      "name": "uv_index_0_2",
+      "value": "Low"
+    },
+    {
+      "name": "uv_index_3_5",
+      "value": "Moderate"
+    },
+    {
+      "name": "uv_index_6_7",
+      "value": "High"
+    },
+    {
+      "name": "uv_index_8_10",
+      "value": "Very high"
+    },
+    {
+      "name": "uv_index_11",
+      "value": "Extreme"
+    },
+    {
+      "name": "uv_index_maximum_value",
+      "value": "@string/chart_maximum_value"
+    },
+    {
+      "name": "uv_index_about",
+      "value": "About UV index"
+    },
+    {
+      "name": "uv_index_about_description",
+      "value": "The UV index measures the strength of the sun’s ultraviolet radiation. The higher it is, the greater and faster it can cause sunburn, skin cancer and eye damage."
+    },
+    {
+      "name": "uv_index_scale",
+      "value": "UV index scale"
+    },
+    {
+      "name": "uv_index_description",
+      "value": "@string/label_description"
+    },
+    {
+      "name": "uv_index_time_to_burn",
+      "value": "Time to burn"
+    },
+    {
+      "name": "uv_index_time_to_burn_explanations",
+      "value": "The exact time to burn depends on the altitude, the presence of reflective ground like water or snow, your skin type, and the use of sunscreen."
+    },
+    {
+      "name": "uv_alert_level",
+      "value": "Alert"
+    },
+    {
+      "name": "air_quality_index",
+      "value": "Air quality index"
+    },
+    {
+      "name": "air_quality_index_short",
+      "value": "AQI"
+    },
+    {
+      "name": "air_quality_index_about",
+      "value": "About air quality index"
+    },
+    {
+      "name": "air_quality_index_about_description_1",
+      "value": "Air quality index (AQI) is a scale designed to help you understand how polluted the air is in a particular area, and the potential risks to your health."
+    },
+    {
+      "name": "air_quality_index_about_description_2",
+      "value": "The scale used in this app is based on World Health Organization recommendations, rather than local regulations, to have meaningful categories, and make it easier to compare pollution levels between countries."
+    },
+    {
+      "name": "air_quality_index_scale",
+      "value": "Air quality index scale"
+    },
+    {
+      "name": "air_quality_index_description",
+      "value": "@string/label_description"
+    },
+    {
+      "name": "air_quality_index_harmless_exposure",
+      "value": "Harmless exposure"
+    },
+    {
+      "name": "air_quality_level_1",
+      "value": "Excellent"
+    },
+    {
+      "name": "air_quality_level_1_description",
+      "value": "The air quality is ideal for most individuals; enjoy your normal outdoor activities."
+    },
+    {
+      "name": "air_quality_level_1_harmless_exposure",
+      "value": "> 1 year"
+    },
+    {
+      "name": "air_quality_level_2",
+      "value": "Fair"
+    },
+    {
+      "name": "air_quality_level_2_description",
+      "value": "The air quality is generally acceptable for most individuals. However, sensitive groups may experience minor to moderate symptoms from long-term exposure."
+    },
+    {
+      "name": "air_quality_level_2_harmless_exposure",
+      "value": "< 1 year"
+    },
+    {
+      "name": "air_quality_level_3",
+      "value": "Poor"
+    },
+    {
+      "name": "air_quality_level_3_description",
+      "value": "The air has reached a high level of pollution and is unhealthy for sensitive groups. Reduce time spent outside if you are feeling symptoms such as difficulty breathing or throat irritation."
+    },
+    {
+      "name": "air_quality_level_3_harmless_exposure",
+      "value": "< 1 day"
+    },
+    {
+      "name": "air_quality_level_4",
+      "value": "Unhealthy"
+    },
+    {
+      "name": "air_quality_level_4_description",
+      "value": "Health effects can be immediately felt by sensitive groups. Healthy individuals may experience difficulty breathing and throat irritation with prolonged exposure. Limit outdoor activity."
+    },
+    {
+      "name": "air_quality_level_4_harmless_exposure",
+      "value": "< 1 hour"
+    },
+    {
+      "name": "air_quality_level_5",
+      "value": "Very unhealthy"
+    },
+    {
+      "name": "air_quality_level_5_description",
+      "value": "Health effects will be immediately felt by sensitive groups and should avoid outdoor activity. Healthy individuals are likely to experience difficulty breathing and throat irritation; consider staying indoors and rescheduling outdoor activities."
+    },
+    {
+      "name": "air_quality_level_5_harmless_exposure",
+      "value": "< a few minutes"
+    },
+    {
+      "name": "air_quality_level_6",
+      "value": "Dangerous"
+    },
+    {
+      "name": "air_quality_level_6_description",
+      "value": "Any exposure to the air, even for a few minutes, can lead to serious health effects on everybody. Avoid outdoor activities."
+    },
+    {
+      "name": "air_quality_level_6_harmless_exposure",
+      "value": "< 1 minute"
+    },
+    {
+      "name": "air_quality_average",
+      "value": "@string/chart_average"
+    },
+    {
+      "name": "air_quality_pollutant_primary",
+      "value": "Primary pollutant"
+    },
+    {
+      "name": "air_quality_pollutant_details",
+      "value": "Pollutant details"
+    },
+    {
+      "name": "air_quality_health_information",
+      "value": "Health information"
+    },
+    {
+      "name": "air_quality_pm25",
+      "value": "PM2.5"
+    },
+    {
+      "name": "air_quality_pm25_voice",
+      "value": "PM two point five"
+    },
+    {
+      "name": "air_quality_pm25_full",
+      "value": "Fine particulate matter (< %s)"
+    },
+    {
+      "name": "air_quality_pm25_about",
+      "value": "About fine particulate matter (%s)"
+    },
+    {
+      "name": "air_quality_pm25_index",
+      "value": "Air quality index scale for %s"
+    },
+    {
+      "name": "air_quality_pm10",
+      "value": "PM10"
+    },
+    {
+      "name": "air_quality_pm10_voice",
+      "value": "PM ten"
+    },
+    {
+      "name": "air_quality_pm10_full",
+      "value": "Inhalable particulate matter (< %s)"
+    },
+    {
+      "name": "air_quality_pm10_about",
+      "value": "About inhalable particulate matter (%s)"
+    },
+    {
+      "name": "air_quality_pm10_index",
+      "value": "Air quality index scale for %s"
+    },
+    {
+      "name": "air_quality_pm_sources",
+      "value": "Main sources are combustion processes (e.g. power plants, indoor heating, car exhausts, wildfires), mechanical processes (e.g. construction, mineral dust, agriculture) and biological particles (e.g. pollen, mold, bacteria, viruses)."
+    },
+    {
+      "name": "air_quality_so2",
+      "value": "SO2"
+    },
+    {
+      "name": "air_quality_so2_voice",
+      "value": "Sulfur dioxide"
+    },
+    {
+      "name": "air_quality_so2_full",
+      "value": "Sulfur dioxide (%s)"
+    },
+    {
+      "name": "air_quality_so2_about",
+      "value": "About sulfur dioxide (%s)"
+    },
+    {
+      "name": "air_quality_so2_index",
+      "value": "Air quality index scale for %s"
+    },
+    {
+      "name": "air_quality_so2_sources",
+      "value": "Main sources are burning processes of sulfur-containing fuel in industry, transportation and power plants."
+    },
+    {
+      "name": "air_quality_no2",
+      "value": "NO2"
+    },
+    {
+      "name": "air_quality_no2_voice",
+      "value": "Nitrogen dioxide"
+    },
+    {
+      "name": "air_quality_no2_full",
+      "value": "Nitrogen dioxide (%s)"
+    },
+    {
+      "name": "air_quality_no2_about",
+      "value": "About nitrogen dioxide (%s)"
+    },
+    {
+      "name": "air_quality_no2_index",
+      "value": "Air quality index scale for %s"
+    },
+    {
+      "name": "air_quality_no2_sources",
+      "value": "Main sources are fuel burning processes, such as those used in industry and transportation."
+    },
+    {
+      "name": "air_quality_o3",
+      "value": "O3"
+    },
+    {
+      "name": "air_quality_o3_voice",
+      "value": "Ozone"
+    },
+    {
+      "name": "air_quality_o3_full",
+      "value": "Ground-level ozone (%s)"
+    },
+    {
+      "name": "air_quality_o3_about",
+      "value": "About ground-level ozone (%s)"
+    },
+    {
+      "name": "air_quality_o3_index",
+      "value": "Air quality index scale for %s"
+    },
+    {
+      "name": "air_quality_o3_sources",
+      "value": "Ozone is created in a chemical reaction between atmospheric oxygen, nitrogen oxides, carbon monoxide and organic compounds, in the presence of sunlight."
+    },
+    {
+      "name": "air_quality_co",
+      "value": "CO"
+    },
+    {
+      "name": "air_quality_co_voice",
+      "value": "Carbon monoxide"
+    },
+    {
+      "name": "air_quality_co_full",
+      "value": "Carbon monoxide (%s)"
+    },
+    {
+      "name": "air_quality_co_about",
+      "value": "About carbon monoxide (%s)"
+    },
+    {
+      "name": "air_quality_co_index",
+      "value": "Air quality index scale for %s"
+    },
+    {
+      "name": "air_quality_co_sources",
+      "value": "Typically originates from incomplete combustion of carbon fuels, such as that which occurs in car engines and power plants."
+    },
+    {
+      "name": "pollen_primary",
+      "value": "Primary pollen"
+    },
+    {
+      "name": "pollen_details",
+      "value": "Pollen details"
+    },
+    {
+      "name": "pollen_tree",
+      "value": "Tree"
+    },
+    {
+      "name": "pollen_mold",
+      "value": "Mold"
+    },
+    {
+      "name": "pollen_acer",
+      "value": "Maple"
+    },
+    {
+      "name": "pollen_alnus",
+      "value": "Alder"
+    },
+    {
+      "name": "pollen_alternaria",
+      "value": "Alternaria"
+    },
+    {
+      "name": "pollen_ambrosia",
+      "value": "Ragweed"
+    },
+    {
+      "name": "pollen_artemisia",
+      "value": "Mugwort"
+    },
+    {
+      "name": "pollen_atriplex",
+      "value": "Saltbush"
+    },
+    {
+      "name": "pollen_betula",
+      "value": "Birch"
+    },
+    {
+      "name": "pollen_carpinus",
+      "value": "Hornbeam"
+    },
+    {
+      "name": "pollen_castanea",
+      "value": "Chestnut tree"
+    },
+    {
+      "name": "pollen_corylus",
+      "value": "Hazel"
+    },
+    {
+      "name": "pollen_cupressaceae_taxaceae",
+      "value": "Cypress"
+    },
+    {
+      "name": "pollen_fraxinus",
+      "value": "Ash"
+    },
+    {
+      "name": "pollen_juniperus",
+      "value": "Juniper"
+    },
+    {
+      "name": "pollen_olea",
+      "value": "Olive tree"
+    },
+    {
+      "name": "pollen_picea",
+      "value": "Spruce"
+    },
+    {
+      "name": "pollen_pinus",
+      "value": "Pine"
+    },
+    {
+      "name": "pollen_plantaginaceae",
+      "value": "Plantain"
+    },
+    {
+      "name": "pollen_platanus",
+      "value": "Plane-tree"
+    },
+    {
+      "name": "pollen_poaeceae",
+      "value": "Grass"
+    },
+    {
+      "name": "pollen_populus",
+      "value": "Poplar"
+    },
+    {
+      "name": "pollen_quercus",
+      "value": "Oak"
+    },
+    {
+      "name": "pollen_rumex",
+      "value": "Sorrel"
+    },
+    {
+      "name": "pollen_salix",
+      "value": "Willow"
+    },
+    {
+      "name": "pollen_tilia",
+      "value": "Linden"
+    },
+    {
+      "name": "pollen_ulmus",
+      "value": "Elm"
+    },
+    {
+      "name": "pollen_urticaceae",
+      "value": "Nettle/Pellitory"
+    },
+    {
+      "name": "pollen_level_0",
+      "value": "None"
+    },
+    {
+      "name": "pollen_level_1",
+      "value": "Very low"
+    },
+    {
+      "name": "pollen_level_2",
+      "value": "Low"
+    },
+    {
+      "name": "pollen_level_3",
+      "value": "Moderate"
+    },
+    {
+      "name": "pollen_level_4",
+      "value": "High"
+    },
+    {
+      "name": "pollen_level_5",
+      "value": "Very high"
+    },
+    {
+      "name": "ephemeris_moon_phase_new_moon",
+      "value": "New moon"
+    },
+    {
+      "name": "ephemeris_moon_phase_waxing_crescent",
+      "value": "Waxing crescent"
+    },
+    {
+      "name": "ephemeris_moon_phase_first_quarter",
+      "value": "First quarter"
+    },
+    {
+      "name": "ephemeris_moon_phase_waxing_gibbous",
+      "value": "Waxing gibbous"
+    },
+    {
+      "name": "ephemeris_moon_phase_full_moon",
+      "value": "Full moon"
+    },
+    {
+      "name": "ephemeris_moon_phase_waning_gibbous",
+      "value": "Waning gibbous"
+    },
+    {
+      "name": "ephemeris_moon_phase_last_quarter",
+      "value": "Last quarter"
+    },
+    {
+      "name": "ephemeris_moon_phase_waning_crescent",
+      "value": "Waning crescent"
+    },
+    {
+      "name": "ephemeris_sunrise_at",
+      "value": "Sunrise at %s"
+    },
+    {
+      "name": "ephemeris_sunset_at",
+      "value": "Sunset at %s"
+    },
+    {
+      "name": "ephemeris_dawn_at",
+      "value": "Dawn at %s"
+    },
+    {
+      "name": "ephemeris_dusk_at",
+      "value": "Dusk at %s"
+    },
+    {
+      "name": "ephemeris_moonrise_at",
+      "value": "Moonrise at %s"
+    },
+    {
+      "name": "ephemeris_moonset_at",
+      "value": "Moonset at %s"
+    },
+    {
+      "name": "daytime",
+      "value": "Daytime"
+    },
+    {
+      "name": "daytime_short",
+      "value": "Day"
+    },
+    {
+      "name": "nighttime",
+      "value": "Nighttime"
+    },
+    {
+      "name": "nighttime_short",
+      "value": "Night"
+    },
+    {
+      "name": "nighttime_details",
+      "value": "Begins in the evening and lasts until dawn next day"
+    },
+    {
+      "name": "sunshine",
+      "value": "Sunshine"
+    },
+    {
+      "name": "sunshine_duration",
+      "value": "Sunshine duration"
+    },
+    {
+      "name": "humidity",
+      "value": "Humidity"
+    },
+    {
+      "name": "humidity_short",
+      "value": "Humidity"
+    },
+    {
+      "name": "humidity_dew_point",
+      "value": "Humidity / Dew point"
+    },
+    {
+      "name": "humidity_about",
+      "value": "About relative humidity"
+    },
+    {
+      "name": "humidity_about_description",
+      "value": "Relative humidity, more commonly known just as humidity, is the percentage of water vapour present in the air compared to the maximum amount that the air can hold at a given temperature."
+    },
+    {
+      "name": "humidity_from_to_number",
+      "value": "%1$s to %2$s"
+    },
+    {
+      "name": "dew_point",
+      "value": "Dew point"
+    },
+    {
+      "name": "dew_point_short",
+      "value": "Dew point"
+    },
+    {
+      "name": "dew_point_about",
+      "value": "About dew point"
+    },
+    {
+      "name": "dew_point_about_description",
+      "value": "Dew point is what the temperature would need to be cooled to in order to achieve a relative humidity of %s."
+    },
+    {
+      "name": "dew_point_from_to_number",
+      "value": "%1$s to %2$s"
+    },
+    {
+      "name": "pressure",
+      "value": "Pressure"
+    },
+    {
+      "name": "pressure_short",
+      "value": "Pressure"
+    },
+    {
+      "name": "pressure_average",
+      "value": "@string/chart_average"
+    },
+    {
+      "name": "pressure_rising",
+      "value": "Rising"
+    },
+    {
+      "name": "pressure_steady",
+      "value": "Steady"
+    },
+    {
+      "name": "pressure_standard",
+      "value": "Standard"
+    },
+    {
+      "name": "pressure_falling",
+      "value": "Falling"
+    },
+    {
+      "name": "pressure_about",
+      "value": "About pressure"
+    },
+    {
+      "name": "pressure_about_description1",
+      "value": "Atmospheric pressure is the downward pressure exerted by the earth’s atmosphere. This app uses mean sea level pressure (MSLP) to allow easier comparison of pressure from places with different altitudes."
+    },
+    {
+      "name": "pressure_about_description2",
+      "value": "Significant, rapid changes in pressure are used to predict changes in the weather. For example, a drop in pressure can mean that rain or snow is on the way, and rising pressure can mean that weather will improve. Abnormal atmospheric pressure may cause headaches, joint pain, fatigue and other effects."
+    },
+    {
+      "name": "visibility",
+      "value": "Visibility"
+    },
+    {
+      "name": "visibility_short",
+      "value": "Visibility"
+    },
+    {
+      "name": "visibility_about",
+      "value": "About visibility"
+    },
+    {
+      "name": "visibility_about_description",
+      "value": "Visibility tells you how far away you can clearly see objects like buildings and hills. Visibility can be affected by precipitation, fog, dust, smoke or haze."
+    },
+    {
+      "name": "visibility_scale",
+      "value": "Visibility scale"
+    },
+    {
+      "name": "visibility_from_to_number",
+      "value": "%1$s to %2$s"
+    },
+    {
+      "name": "visibility_from_to_description",
+      "value": "%1$s to %2$s"
+    },
+    {
+      "name": "visibility_very_poor",
+      "value": "Very poor"
+    },
+    {
+      "name": "visibility_poor",
+      "value": "Poor"
+    },
+    {
+      "name": "visibility_moderate",
+      "value": "Moderate"
+    },
+    {
+      "name": "visibility_good",
+      "value": "Good"
+    },
+    {
+      "name": "visibility_clear",
+      "value": "Clear"
+    },
+    {
+      "name": "visibility_perfectly_clear",
+      "value": "Perfectly clear"
+    },
+    {
+      "name": "cloud_cover",
+      "value": "Cloud cover"
+    },
+    {
+      "name": "cloud_cover_short",
+      "value": "Cover"
+    },
+    {
+      "name": "cloud_cover_about",
+      "value": "About cloud cover"
+    },
+    {
+      "name": "cloud_cover_about_description",
+      "value": "Cloud cover refers to the percentage of the sky obscured by clouds on average. The cloud cover is correlated to the sunshine duration."
+    },
+    {
+      "name": "cloud_cover_from_to_number",
+      "value": "%1$s to %2$s"
+    },
+    {
+      "name": "cloud_cover_from_to_description",
+      "value": "%1$s to %2$s"
+    },
+    {
+      "name": "cloud_cover_scale",
+      "value": "Cloud cover scale"
+    },
+    {
+      "name": "ceiling",
+      "value": "Ceiling"
+    },
+    {
+      "name": "ceiling_short",
+      "value": "Ceiling"
+    },
+    {
+      "name": "data_sources",
+      "value": "Data sources"
+    },
+    {
+      "name": "data_modified",
+      "value": "This material has been modified from the original by %s mainly to compute or extrapolate missing data."
+    },
+    {
+      "name": "weather_message_data_refresh_failed",
+      "value": "Data refresh failed"
+    },
+    {
+      "name": "weather_message_unsupported_feature",
+      "value": "Source doesn’t support one of requested features"
+    },
+    {
+      "name": "weather_message_invalid_location",
+      "value": "Invalid location, please delete it and re-add"
+    },
+    {
+      "name": "weather_message_too_frequent_refreshes",
+      "value": "Please wait a few seconds before retrying…"
+    },
+    {
+      "name": "weather_api_limit_reached_title",
+      "value": "API requests limit reached"
+    },
+    {
+      "name": "weather_api_limit_reached_content",
+      "value": "To workaround the limit, add your own API key."
+    },
+    {
+      "name": "weather_api_unauthorized_title",
+      "value": "API access unauthorized"
+    },
+    {
+      "name": "weather_api_unauthorized_content",
+      "value": "On some weather data sources, you need to provide your own API key. If you already provided one, please double-check the API key you provided."
+    },
+    {
+      "name": "weather_api_key_required_missing_title",
+      "value": "Required API key missing"
+    },
+    {
+      "name": "weather_api_key_required_missing_content",
+      "value": "To use this source, you need to provide an API key."
+    },
+    {
+      "name": "weather_source_recommended",
+      "value": "Recommended"
+    },
+    {
+      "name": "weather_source_continent_worldwide",
+      "value": "Worldwide"
+    },
+    {
+      "name": "weather_source_continent_africa",
+      "value": "Africa"
+    },
+    {
+      "name": "weather_source_continent_asia",
+      "value": "Asia"
+    },
+    {
+      "name": "weather_source_continent_europe",
+      "value": "Europe"
+    },
+    {
+      "name": "weather_source_continent_north_america",
+      "value": "North America"
+    },
+    {
+      "name": "weather_source_continent_oceania",
+      "value": "Oceania"
+    },
+    {
+      "name": "weather_source_continent_south_america",
+      "value": "South America"
+    },
+    {
+      "name": "settings_weather_source_portal",
+      "value": "Portal"
+    },
+    {
+      "name": "weather_source_accu_preference_portal_developer",
+      "value": "Developer"
+    },
+    {
+      "name": "weather_source_accu_preference_portal_enterprise",
+      "value": "Enterprise"
+    },
+    {
+      "name": "setting_weather_source_accu_days",
+      "value": "Days"
+    },
+    {
+      "name": "weather_source_accu_preference_days_1",
+      "value": "1 day"
+    },
+    {
+      "name": "weather_source_accu_preference_days_5",
+      "value": "5 days"
+    },
+    {
+      "name": "weather_source_accu_preference_days_10",
+      "value": "10 days"
+    },
+    {
+      "name": "weather_source_accu_preference_days_15",
+      "value": "15 days"
+    },
+    {
+      "name": "setting_weather_source_accu_hours",
+      "value": "Hours"
+    },
+    {
+      "name": "weather_source_accu_preference_hours_1",
+      "value": "1 hour"
+    },
+    {
+      "name": "weather_source_accu_preference_hours_12",
+      "value": "12 hours"
+    },
+    {
+      "name": "weather_source_accu_preference_hours_24",
+      "value": "24 hours"
+    },
+    {
+      "name": "weather_source_accu_preference_hours_72",
+      "value": "72 hours"
+    },
+    {
+      "name": "weather_source_accu_preference_hours_120",
+      "value": "120 hours"
+    },
+    {
+      "name": "weather_source_accu_preference_hours_240",
+      "value": "240 hours"
+    },
+    {
+      "name": "broadcast_source_breezy_weather_update_notifier",
+      "value": "%s Location Update Notifier"
+    },
+    {
+      "name": "locations",
+      "value": "Locations"
+    },
+    {
+      "name": "location_current",
+      "value": "Current location"
+    },
+    {
+      "name": "location_custom_name",
+      "value": "Custom name"
+    },
+    {
+      "name": "location_reverse_geocoding",
+      "value": "Address lookup"
+    },
+    {
+      "name": "location_results_by",
+      "value": "Location results by %s"
+    },
+    {
+      "name": "location_message_added",
+      "value": "Location added"
+    },
+    {
+      "name": "location_message_updated",
+      "value": "Location updated"
+    },
+    {
+      "name": "location_message_already_exists",
+      "value": "Location list already contains this location with this forecast source."
+    },
+    {
+      "name": "location_message_deleted",
+      "value": "Location deleted"
+    },
+    {
+      "name": "location_delete_location_dialog_title",
+      "value": "Delete location?"
+    },
+    {
+      "name": "location_delete_location_dialog_message",
+      "value": "You’re about to delete “%s” from your list of saved locations."
+    },
+    {
+      "name": "location_delete_location_dialog_message_no_name",
+      "value": "You’re about to delete this location from your list of saved locations."
+    },
+    {
+      "name": "location_message_list_cannot_be_empty",
+      "value": "Location list cannot be empty"
+    },
+    {
+      "name": "location_swipe_to_delete",
+      "value": "You can swipe left to delete this item"
+    },
+    {
+      "name": "location_message_search_failed",
+      "value": "Location search failed"
+    },
+    {
+      "name": "location_message_failed_to_locate",
+      "value": "Failed to find current location"
+    },
+    {
+      "name": "location_message_permission_missing",
+      "value": "Access location permission missing"
+    },
+    {
+      "name": "location_message_permission_background_missing",
+      "value": "Access location in background permission missing"
+    },
+    {
+      "name": "location_message_location_access_off",
+      "value": "Location access is off"
+    },
+    {
+      "name": "location_message_reverse_geocoding_failed",
+      "value": "Weather source failed to find a matching location"
+    },
+    {
+      "name": "location_dialog_failed_to_locate_action_select_source",
+      "value": "Use another location service"
+    },
+    {
+      "name": "location_dialog_failed_to_locate_action_add_manually",
+      "value": "Add location manually and delete “%s”"
+    },
+    {
+      "name": "location_search_placeholder",
+      "value": "Search for a location…"
+    },
+    {
+      "name": "location_search_source",
+      "value": "Location search source"
+    },
+    {
+      "name": "location_search_change_source",
+      "value": "Change location search source"
+    },
+    {
+      "name": "location_search_no_results",
+      "value": "%1$s can’t find %2$s"
+    },
+    {
+      "name": "location_search_no_results_advice",
+      "value": "Make sure your search is spelled correctly and not too specific. Alternatively, you can try another location search source which may produce different results."
+    },
+    {
+      "name": "location_current_not_found_yet",
+      "value": "Current location not found yet…"
+    },
+    {
+      "name": "location_last_updated_x",
+      "value": "Last updated %s"
+    },
+    {
+      "name": "location_has_active_alerts",
+      "value": "Active alert"
+    },
+    {
+      "name": "location_service_native",
+      "value": "Native API"
+    },
+    {
+      "name": "action_location_list",
+      "value": "Location list"
+    },
+    {
+      "name": "action_search",
+      "value": "Search"
+    },
+    {
+      "name": "action_add_current_location",
+      "value": "Add current location"
+    },
+    {
+      "name": "action_add_new_location",
+      "value": "Add a new location"
+    },
+    {
+      "name": "action_add_as_location",
+      "value": "Add as location"
+    },
+    {
+      "name": "action_add_debug_location",
+      "value": "Add debug location"
+    },
+    {
+      "name": "action_edit_location",
+      "value": "Edit this location"
+    },
+    {
+      "name": "action_open_in_other_app",
+      "value": "Open in another app"
+    },
+    {
+      "name": "action_open_in_other_app_description",
+      "value": "Open this location in another app"
+    },
+    {
+      "name": "action_open_in_other_app_no_app",
+      "value": "No maps app found"
+    },
+    {
+      "name": "action_settings",
+      "value": "Settings"
+    },
+    {
+      "name": "action_configure_item",
+      "value": "Configure %s"
+    },
+    {
+      "name": "action_preview",
+      "value": "Preview"
+    },
+    {
+      "name": "action_about",
+      "value": "About"
+    },
+    {
+      "name": "action_dependencies",
+      "value": "@string/about_dependencies"
+    },
+    {
+      "name": "action_refresh",
+      "value": "Refresh"
+    },
+    {
+      "name": "action_pull_down_to_refresh",
+      "value": "Pull down to refresh"
+    },
+    {
+      "name": "action_restart",
+      "value": "Restart"
+    },
+    {
+      "name": "action_more",
+      "value": "More"
+    },
+    {
+      "name": "action_edit",
+      "value": "Edit"
+    },
+    {
+      "name": "action_change",
+      "value": "Change"
+    },
+    {
+      "name": "action_delete",
+      "value": "Delete"
+    },
+    {
+      "name": "action_back",
+      "value": "Back"
+    },
+    {
+      "name": "action_next",
+      "value": "Next"
+    },
+    {
+      "name": "action_done",
+      "value": "Done"
+    },
+    {
+      "name": "action_save",
+      "value": "Save"
+    },
+    {
+      "name": "action_undo",
+      "value": "Undo"
+    },
+    {
+      "name": "action_set",
+      "value": "Set"
+    },
+    {
+      "name": "action_help",
+      "value": "Help"
+    },
+    {
+      "name": "action_learn_more",
+      "value": "Learn more"
+    },
+    {
+      "name": "action_continue",
+      "value": "Continue"
+    },
+    {
+      "name": "action_confirm",
+      "value": "Confirm"
+    },
+    {
+      "name": "action_close",
+      "value": "Close"
+    },
+    {
+      "name": "action_close_menu",
+      "value": "Close menu"
+    },
+    {
+      "name": "action_toggle_data_type_menu",
+      "value": "Toggle the data type selection menu"
+    },
+    {
+      "name": "action_share",
+      "value": "Share"
+    },
+    {
+      "name": "action_share_no_app",
+      "value": "No app to share with found"
+    },
+    {
+      "name": "action_translate",
+      "value": "Translate"
+    },
+    {
+      "name": "action_translate_no_app",
+      "value": "No translation app found"
+    },
+    {
+      "name": "action_download",
+      "value": "Download"
+    },
+    {
+      "name": "action_show_errors",
+      "value": "Tap to see details"
+    },
+    {
+      "name": "action_show",
+      "value": "Show"
+    },
+    {
+      "name": "action_enable",
+      "value": "Enable"
+    },
+    {
+      "name": "action_allow",
+      "value": "Allow"
+    },
+    {
+      "name": "action_grant_permission",
+      "value": "Tap to grant the permission."
+    },
+    {
+      "name": "label_description",
+      "value": "Description"
+    },
+    {
+      "name": "label_expanded",
+      "value": "Expanded"
+    },
+    {
+      "name": "label_collapsed",
+      "value": "Collapsed"
+    },
+    {
+      "name": "dialog_app_update_check_title",
+      "value": "Stay up-to-date"
+    },
+    {
+      "name": "dialog_app_update_check_content",
+      "value": "Tap here to enable notifications about app updates."
+    },
+    {
+      "name": "dialog_permissions_notification_title",
+      "value": "Stay informed"
+    },
+    {
+      "name": "dialog_permissions_notification_content",
+      "value": "Tap here to enable notifications about weather alerts, or decide later in Settings."
+    },
+    {
+      "name": "dialog_permissions_location_title",
+      "value": "Access location information"
+    },
+    {
+      "name": "dialog_permissions_location_content",
+      "value": "To use this feature, you need to grant the app permission to access your current location. It will only be shared with the selected weather sources. If you changed your mind, you can cancel the process and add a fixed location manually."
+    },
+    {
+      "name": "dialog_permissions_location_background_title",
+      "value": "Access location in background"
+    },
+    {
+      "name": "dialog_permissions_location_background_content",
+      "value": "To allow weather refresh in the background to be made for the most recent current location known by Android, you need to set location permission to “Allow all the time”. If you don’t, weather will be refreshed based on the latest retrieved coordinates in the foreground, which can be outdated."
+    },
+    {
+      "name": "dialog_refresh_error_details_title",
+      "value": "Refresh errors"
+    },
+    {
+      "name": "dialog_refresh_error_details_content",
+      "value": "Tap on error messages with a question mark to get further help."
+    },
+    {
+      "name": "dialog_time_picker_select_time",
+      "value": "Select time"
+    },
+    {
+      "name": "dialog_time_picker_input_time",
+      "value": "Input time"
+    },
+    {
+      "name": "dialog_time_picker_toggle_touch_input_voice",
+      "value": "Switch to Touch Input"
+    },
+    {
+      "name": "dialog_time_picker_toggle_text_input_voice",
+      "value": "Switch to Text Input"
+    },
+    {
+      "name": "message_multiple_refresh_errors",
+      "value": "Refresh completed with errors"
+    },
+    {
+      "name": "message_invalid_incomplete_data",
+      "value": "Invalid or incomplete data received from server"
+    },
+    {
+      "name": "message_outdated_server_data",
+      "value": "Outdated data received from server"
+    },
+    {
+      "name": "message_incompatible_times_title",
+      "value": "Incompatible forecast times"
+    },
+    {
+      "name": "message_incompatible_times_content",
+      "value": "Change your forecast or air quality source so that times match."
+    },
+    {
+      "name": "message_network_unavailable",
+      "value": "Network unavailable"
+    },
+    {
+      "name": "message_server_timeout",
+      "value": "Request timed out"
+    },
+    {
+      "name": "message_server_insecure_title",
+      "value": "Secure connection failed"
+    },
+    {
+      "name": "message_server_unavailable_title",
+      "value": "Server unavailable"
+    },
+    {
+      "name": "message_server_unavailable_content",
+      "value": "This is usually a temporary error. If the error persists, please report an issue on GitHub."
+    },
+    {
+      "name": "message_parsing_error_title",
+      "value": "Failed to parse weather data"
+    },
+    {
+      "name": "message_parsing_error_content",
+      "value": "Make sure you updated to latest version of the app. Server may be temporarily unavailable, in that case, please try again later. If the problem persists, please dump a crash log from debug settings, and report an issue on GitHub."
+    },
+    {
+      "name": "message_source_not_installed_error_title",
+      "value": "Source no longer available"
+    },
+    {
+      "name": "message_source_not_installed_error_content",
+      "value": "Either change the weather sources for this location, or delete and re-add this location."
+    },
+    {
+      "name": "message_source_non_free_network_title",
+      "value": "This source requires the Standard version of the app"
+    },
+    {
+      "name": "message_source_non_free_network_content",
+      "value": "You’re using the Freenet version of the app, which only supports sources hosted on a free network. To keep using this source, switch back to the Standard version. Otherwise, choose a different source."
+    },
+    {
+      "name": "message_tap_again_to_exit",
+      "value": "Tap again to exit"
+    },
+    {
+      "name": "message_please_wait_refresh",
+      "value": "Please wait for refresh to complete"
+    },
+    {
+      "name": "widget_day",
+      "value": "Daily"
+    },
+    {
+      "name": "widget_week",
+      "value": "Weekly"
+    },
+    {
+      "name": "widget_day_week",
+      "value": "Daily + Weekly"
+    },
+    {
+      "name": "widget_clock_day_horizontal",
+      "value": "Clock + Daily (Horizontal style)"
+    },
+    {
+      "name": "widget_clock_day_details",
+      "value": "Clock + Daily (Details)"
+    },
+    {
+      "name": "widget_clock_day_vertical",
+      "value": "Clock + Daily (Vertical style)"
+    },
+    {
+      "name": "widget_clock_day_week",
+      "value": "Clock + Daily + Weekly"
+    },
+    {
+      "name": "widget_text",
+      "value": "Text"
+    },
+    {
+      "name": "widget_trend_daily",
+      "value": "Daily trend"
+    },
+    {
+      "name": "widget_trend_hourly",
+      "value": "Hourly trend"
+    },
+    {
+      "name": "widget_multi_city",
+      "value": "Multi city"
+    },
+    {
+      "name": "widget_material_you_forecast",
+      "value": "Material You – Forecast"
+    },
+    {
+      "name": "widget_material_you_current",
+      "value": "Material You – Current"
+    },
+    {
+      "name": "widget_refreshing",
+      "value": "Refreshing"
+    },
+    {
+      "name": "widget_ellipsis",
+      "value": "…"
+    },
+    {
+      "name": "widget_label_view_style",
+      "value": "View style"
+    },
+    {
+      "name": "widget_label_show_widget_card",
+      "value": "Background color"
+    },
+    {
+      "name": "widget_label_show_widget_card_alpha",
+      "value": "Opacity"
+    },
+    {
+      "name": "widget_label_hide_subtitle",
+      "value": "Hide subtitle"
+    },
+    {
+      "name": "widget_label_hide_header",
+      "value": "Hide header"
+    },
+    {
+      "name": "widget_label_subtitle_data",
+      "value": "Subtitle data"
+    },
+    {
+      "name": "widget_label_text_color",
+      "value": "Text color"
+    },
+    {
+      "name": "widget_label_text_size",
+      "value": "Text size"
+    },
+    {
+      "name": "widget_label_clock_font",
+      "value": "Clock font"
+    },
+    {
+      "name": "widget_label_hide_alternate_calendar",
+      "value": "Hide alternate calendar"
+    },
+    {
+      "name": "widget_label_align_end",
+      "value": "Align right"
+    },
+    {
+      "name": "widget_subtitle_data_time",
+      "value": "Refresh time"
+    },
+    {
+      "name": "widget_subtitle_data_aqi",
+      "value": "Air quality"
+    },
+    {
+      "name": "widget_subtitle_data_wind",
+      "value": "Wind"
+    },
+    {
+      "name": "widget_subtitle_data_feels_like",
+      "value": "Feels like temperature"
+    },
+    {
+      "name": "widget_subtitle_data_alternate_calendar",
+      "value": "@string/settings_appearance_calendar_title"
+    },
+    {
+      "name": "widget_subtitle_data_custom",
+      "value": "Custom"
+    },
+    {
+      "name": "widget_custom_subtitle_help_content_description",
+      "value": "Show custom subtitle keywords help"
+    },
+    {
+      "name": "widget_custom_subtitle_alert_box_title",
+      "value": "Custom subtitle help"
+    },
+    {
+      "name": "widget_custom_subtitle_explanation",
+      "value": "You can input anything, but please pay attention to the length of the text. If you want to quote weather data, please use $ to reference the corresponding keyword.\n\nFor example, “Current weather is: $cw$.” will be displayed as “Current weather is: Clear sky.”."
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_cw_description",
+      "value": "Current weather"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_ct_description",
+      "value": "Current temperature (°C/°F)"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_ctd_description",
+      "value": "Current temperature (°)"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_at_description",
+      "value": "Current feels like temperature (°C/°F)"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_atd_description",
+      "value": "Current feels like temperature (°)"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_cwd_description",
+      "value": "Current wind"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_caqi_description",
+      "value": "Current air quality index"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_cuv_description",
+      "value": "Current UV"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_ch_description",
+      "value": "Current humidity"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_cps_description",
+      "value": "Current pressure"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_cv_description",
+      "value": "Current visibility"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_cdp_description",
+      "value": "Current dew point"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_al_description",
+      "value": "Alerts"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_als_description",
+      "value": "Alerts (short)"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_l_description",
+      "value": "Location"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_lat_description",
+      "value": "Latitude"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_lon_description",
+      "value": "Longitude"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_ut_description",
+      "value": "Update time"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_d_description",
+      "value": "Date"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_lc_description",
+      "value": "@string/settings_appearance_calendar_title"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_w_description",
+      "value": "Week"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_ws_description",
+      "value": "Week (short)"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_dd_description",
+      "value": "Daily description"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_hd_description",
+      "value": "Hourly description"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_enter_description",
+      "value": "Newline"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xdw_description",
+      "value": "Daytime weather of today, tomorrow, …, 4 days later"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xnw_description",
+      "value": "Nighttime weather of today, tomorrow, …, 4 days later"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xdt_description",
+      "value": "Daytime temperature of today, tomorrow, …, 4 days later (°C/°F)"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xnt_description",
+      "value": "Nighttime temperature of today, tomorrow, …, 4 days later (°C/°F)"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xdtd_description",
+      "value": "Daytime temperature of today, tomorrow, …, 4 days later (°)"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xntd_description",
+      "value": "Nighttime temperature of today, tomorrow, …, 4 days later (°)"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xdp_description",
+      "value": "Daytime precipitation of today, tomorrow, …, 4 days later (%)"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xnp_description",
+      "value": "Nighttime precipitation of today, tomorrow, …, 4 days later (%)"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xdwd_description",
+      "value": "Daytime wind of today, tomorrow, …, 4 days later"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xnwd_description",
+      "value": "Nighttime wind of today, tomorrow, …, 4 days later"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xaqi_description",
+      "value": "Air quality index of today, tomorrow, …, 4 days later"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xpis_description",
+      "value": "Pollen index summary of today, tomorrow, …, 4 days later"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xsr_description",
+      "value": "Sunrise of today, tomorrow, …, 4 days later"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xss_description",
+      "value": "Sunset of today, tomorrow, …, 4 days later"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xmr_description",
+      "value": "Moonrise of today, tomorrow, …, 4 days later"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xms_description",
+      "value": "Moonset of today, tomorrow, …, 4 days later"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xmp_description",
+      "value": "Moon phase of today, tomorrow, …, 4 days later"
+    },
+    {
+      "name": "widget_style_rectangle",
+      "value": "Rectangle"
+    },
+    {
+      "name": "widget_style_symmetry",
+      "value": "Symmetry"
+    },
+    {
+      "name": "widget_style_tile",
+      "value": "Tile"
+    },
+    {
+      "name": "widget_style_mini",
+      "value": "Mini"
+    },
+    {
+      "name": "widget_style_nano",
+      "value": "Nano"
+    },
+    {
+      "name": "widget_style_pixel",
+      "value": "Pixel"
+    },
+    {
+      "name": "widget_style_vertical",
+      "value": "Vertical"
+    },
+    {
+      "name": "widget_style_oreo",
+      "value": "Oreo"
+    },
+    {
+      "name": "widget_style_temperature",
+      "value": "Temperature"
+    },
+    {
+      "name": "widget_week_style_5_days",
+      "value": "5 days"
+    },
+    {
+      "name": "widget_week_style_3_days",
+      "value": "3 days"
+    },
+    {
+      "name": "widget_clock_font_sans_serif_light",
+      "value": "Sans Serif Light"
+    },
+    {
+      "name": "widget_clock_font_sans_serif",
+      "value": "Sans Serif"
+    },
+    {
+      "name": "widget_clock_font_sans_serif_black",
+      "value": "Sans Serif Black"
+    },
+    {
+      "name": "widget_clock_font_analog",
+      "value": "Analog"
+    },
+    {
+      "name": "widget_live_wallpaper_weather_kind",
+      "value": "Weather"
+    },
+    {
+      "name": "widget_live_wallpaper_day_night_type",
+      "value": "Time"
+    },
+    {
+      "name": "widget_live_wallpaper_animations_enable_dangerous",
+      "value": "DANGEROUS"
+    },
+    {
+      "name": "widget_live_wallpaper_animations_enable_warning1",
+      "value": "Wallpaper animations are known to cause, among other things: high battery consumption; battery overheating; high memory consumption; degraded system responsiveness; Android system crash."
+    },
+    {
+      "name": "widget_live_wallpaper_animations_enable_warning2",
+      "value": "If you decide to enable them, you assume full responsibility for any problem that may arise, and no support will be provided."
+    },
+    {
+      "name": "settings_section_general",
+      "value": "General"
+    },
+    {
+      "name": "settings_background_updates",
+      "value": "Background updates"
+    },
+    {
+      "name": "settings_background_updates_summary",
+      "value": "Refresh rate, troubleshoot"
+    },
+    {
+      "name": "settings_background_updates_section_general",
+      "value": "@string/settings_section_general"
+    },
+    {
+      "name": "settings_background_updates_refresh_title",
+      "value": "Refresh rate"
+    },
+    {
+      "name": "settings_background_updates_refresh_never",
+      "value": "Never"
+    },
+    {
+      "name": "settings_background_updates_refresh_never_warning1",
+      "value": "By turning off background updates, you will no longer receive notifications of alerts or precipitation. Widgets won’t be refreshed until you open the app."
+    },
+    {
+      "name": "settings_background_updates_refresh_never_warning2",
+      "value": "The background update process is lightweight: it only refreshes your first location at your select rate, and secondary locations only if you need them, once a day. It’s battery-efficient and should not exceed %d MB of data consumption a month."
+    },
+    {
+      "name": "settings_background_updates_refresh_never_warning3",
+      "value": "Consider using a less frequent refresh rate rather than turning off background updates, otherwise tap “Continue” if you still want to proceed."
+    },
+    {
+      "name": "settings_background_updates_refresh_skip_when_battery_low",
+      "value": "Skip when battery is low"
+    },
+    {
+      "name": "settings_background_updates_section_troubleshoot",
+      "value": "Troubleshoot"
+    },
+    {
+      "name": "settings_background_updates_battery_optimization",
+      "value": "Disable battery optimization"
+    },
+    {
+      "name": "settings_background_updates_battery_optimization_summary",
+      "value": "This is the first thing to try when you don’t receive notifications or widgets are not refreshing."
+    },
+    {
+      "name": "settings_background_updates_battery_optimization_activity_not_found",
+      "value": "Couldn’t open device settings."
+    },
+    {
+      "name": "settings_background_updates_battery_optimization_disabled",
+      "value": "Battery optimization is already disabled."
+    },
+    {
+      "name": "settings_background_updates_dont_kill_my_app_title",
+      "value": "Manufacturer specific instructions"
+    },
+    {
+      "name": "settings_background_updates_dont_kill_my_app_summary",
+      "value": "Some manufacturers have additional app restrictions that kill background services. The Don’t kill my app! website has info on how to fix it."
+    },
+    {
+      "name": "settings_background_updates_worker_info_title",
+      "value": "Worker info"
+    },
+    {
+      "name": "settings_background_updates_worker_info_summary",
+      "value": "Last run: %s"
+    },
+    {
+      "name": "settings_background_updates_worker_info_enqueued",
+      "value": "Enqueued"
+    },
+    {
+      "name": "settings_background_updates_worker_info_finished",
+      "value": "Finished"
+    },
+    {
+      "name": "settings_background_updates_worker_info_running",
+      "value": "Running"
+    },
+    {
+      "name": "settings_location",
+      "value": "Location"
+    },
+    {
+      "name": "settings_location_summary",
+      "value": "Location services settings"
+    },
+    {
+      "name": "settings_location_section_general",
+      "value": "@string/settings_section_general"
+    },
+    {
+      "name": "settings_location_service",
+      "value": "Location service"
+    },
+    {
+      "name": "settings_location_access_permission_already_granted",
+      "value": "Permission already granted"
+    },
+    {
+      "name": "settings_location_access_switch_title",
+      "value": "Location access"
+    },
+    {
+      "name": "settings_location_access_switch_summaryOn",
+      "value": "Allowed. You can add your current location as a location."
+    },
+    {
+      "name": "settings_location_access_switch_summaryOff",
+      "value": "Please allow if you want to be able to add your current location as a location."
+    },
+    {
+      "name": "settings_location_access_background_title",
+      "value": "Location access in background"
+    },
+    {
+      "name": "settings_location_access_background_summaryOn",
+      "value": "Enabled. App will be able to refresh weather data for your current location in background."
+    },
+    {
+      "name": "settings_location_access_background_summaryOff",
+      "value": "Please enable “Allow all the time” to have background refreshes for your current location."
+    },
+    {
+      "name": "settings_location_access_precise_title",
+      "value": "Device’s GPS usage"
+    },
+    {
+      "name": "settings_location_access_precise_summaryOn",
+      "value": "Enabled. Device’s network provider will be used in priority and most of the time, but GPS can also be used as a fallback."
+    },
+    {
+      "name": "settings_location_access_precise_summaryOff",
+      "value": "Enable “Use precise location” if you have trouble getting a location."
+    },
+    {
+      "name": "settings_global",
+      "value": "Global settings"
+    },
+    {
+      "name": "settings_per_location",
+      "value": "Location preferences"
+    },
+    {
+      "name": "settings_per_location_summary",
+      "value": "Additional customizations for this location"
+    },
+    {
+      "name": "settings_per_location_theme",
+      "value": "Theme"
+    },
+    {
+      "name": "settings_weather_sources",
+      "value": "Weather sources"
+    },
+    {
+      "name": "settings_weather_sources_summary",
+      "value": "Default weather source for new locations, custom API keys, other source settings"
+    },
+    {
+      "name": "settings_weather_sources_section_general",
+      "value": "@string/settings_section_general"
+    },
+    {
+      "name": "settings_weather_sources_default_source",
+      "value": "Default source for new locations"
+    },
+    {
+      "name": "settings_weather_source_non_freenet",
+      "value": "%s (non-free network service)"
+    },
+    {
+      "name": "settings_weather_source_unavailable",
+      "value": "%s (unavailable)"
+    },
+    {
+      "name": "settings_weather_source_not_configured",
+      "value": "%s (not configured)"
+    },
+    {
+      "name": "settings_weather_source_none",
+      "value": "None"
+    },
+    {
+      "name": "settings_weather_source_freenet_disclaimer",
+      "value": "You are using the Freenet version of the app. Switch to the Standard version if you want to use non-free network services."
+    },
+    {
+      "name": "settings_weather_source_current_position_disclaimer",
+      "value": "More weather sources may become available for your location after the first refresh."
+    },
+    {
+      "name": "settings_weather_sources_per_location_summary",
+      "value": "Customize weather data sources used for this location"
+    },
+    {
+      "name": "settings_source_default_value",
+      "value": "Default (unchanged)"
+    },
+    {
+      "name": "settings_source_api_key",
+      "value": "API key"
+    },
+    {
+      "name": "settings_source_api_key_invalid",
+      "value": "Value is not in the expected format"
+    },
+    {
+      "name": "settings_location_source_baidu_ip_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_accu_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_eccc_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_open_weather_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_pirate_weather_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_here_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_mf_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_atmo_aura_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_atmo_france_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_atmo_grand_est_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_atmo_hdf_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_atmo_sud_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_cwa_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_bmkg_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_met_ie_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_met_office_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_aemet_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_infoplaza_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_source_instance",
+      "value": "Instance"
+    },
+    {
+      "name": "settings_source_instance_invalid",
+      "value": "Must be an https URL ending with a /"
+    },
+    {
+      "name": "settings_source_instance_geocoding",
+      "value": "Geocoding instance"
+    },
+    {
+      "name": "settings_weather_source_anam_bf_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_anamet_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_bright_sky_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_dccms_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_dmn_ne_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_dwr_gm_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_ethiomet_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_fpas_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_gmet_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_igebu_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_imngb_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_mali_meteo_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_meteo_benin_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_meteo_tchad_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_mettelsat_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_msd_zw_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_nominatim_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_pirate_weather_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_knmi_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_sma_sc_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_sma_su_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_ssms_instance",
+      "value": "@string/settings_source_instance"
+    },
+    {
+      "name": "settings_weather_source_open_meteo_instance_forecast",
+      "value": "Forecast instance"
+    },
+    {
+      "name": "settings_weather_source_open_meteo_instance_air_quality",
+      "value": "Air quality instance"
+    },
+    {
+      "name": "settings_weather_source_open_meteo_instance_geocoding",
+      "value": "@string/settings_source_instance_geocoding"
+    },
+    {
+      "name": "settings_weather_source_open_meteo_weather_models",
+      "value": "Weather models"
+    },
+    {
+      "name": "settings_weather_source_open_meteo_weather_models_best_match",
+      "value": "Best match"
+    },
+    {
+      "name": "settings_weather_source_open_meteo_weather_models_best_match_description",
+      "value": "Combines the best weather models for this location"
+    },
+    {
+      "name": "settings_weather_source_open_meteo_weather_models_seamless",
+      "value": "Seamless"
+    },
+    {
+      "name": "settings_weather_source_open_meteo_weather_models_seamless_description",
+      "value": "Combines all weather models from this provider into a seamless prediction"
+    },
+    {
+      "name": "settings_source_geonames_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_weather_source_polleninfo_api_key",
+      "value": "@string/settings_source_api_key"
+    },
+    {
+      "name": "settings_appearance",
+      "value": "Appearance"
+    },
+    {
+      "name": "settings_appearance_summary",
+      "value": "Language, dark mode, icon pack, units"
+    },
+    {
+      "name": "settings_appearance_section_regional",
+      "value": "Language and region"
+    },
+    {
+      "name": "settings_appearance_section_theme",
+      "value": "Theme"
+    },
+    {
+      "name": "settings_appearance_language_title",
+      "value": "Language"
+    },
+    {
+      "name": "settings_appearance_calendar_title",
+      "value": "Alternate calendar"
+    },
+    {
+      "name": "settings_appearance_dark_mode_title",
+      "value": "App dark mode"
+    },
+    {
+      "name": "settings_appearance_dark_mode_custom",
+      "value": "Dark mode from %1$s to %2$s"
+    },
+    {
+      "name": "settings_appearance_dark_mode_locations_title",
+      "value": "Location-based dark mode"
+    },
+    {
+      "name": "settings_appearance_dark_mode_locations_day_night",
+      "value": "Follow day/night"
+    },
+    {
+      "name": "settings_appearance_dark_mode_locations_dark",
+      "value": "Always dark when app is in dark mode"
+    },
+    {
+      "name": "settings_appearance_icon_pack_title",
+      "value": "Icon pack"
+    },
+    {
+      "name": "settings_icon_packs_title",
+      "value": "Icon packs"
+    },
+    {
+      "name": "settings_icon_packs_check_details",
+      "value": "Check details"
+    },
+    {
+      "name": "settings_icon_packs_weather_adaptive_icon",
+      "value": "Weather icon"
+    },
+    {
+      "name": "settings_icon_packs_weather_icon_light",
+      "value": "Light icon"
+    },
+    {
+      "name": "settings_icon_packs_weather_icon_grey",
+      "value": "Grey icon"
+    },
+    {
+      "name": "settings_icon_packs_weather_icon_dark",
+      "value": "Dark icon"
+    },
+    {
+      "name": "settings_icon_packs_get_more",
+      "value": "Get more"
+    },
+    {
+      "name": "settings_units",
+      "value": "Units"
+    },
+    {
+      "name": "settings_units_summary",
+      "value": "Temperature, precipitation, distance, speed, pressure"
+    },
+    {
+      "name": "settings_units_temperature",
+      "value": "Temperature unit"
+    },
+    {
+      "name": "settings_units_precipitation",
+      "value": "Precipitation unit"
+    },
+    {
+      "name": "settings_units_distance",
+      "value": "Distance unit"
+    },
+    {
+      "name": "settings_units_speed",
+      "value": "Speed unit"
+    },
+    {
+      "name": "settings_units_pressure",
+      "value": "Pressure unit"
+    },
+    {
+      "name": "settings_main",
+      "value": "Main screen"
+    },
+    {
+      "name": "settings_main_summary",
+      "value": "Blocks order, items displayed, animations"
+    },
+    {
+      "name": "settings_main_section_displayed_data",
+      "value": "Displayed data"
+    },
+    {
+      "name": "settings_main_cards_title",
+      "value": "Blocks"
+    },
+    {
+      "name": "settings_main_daily_trends_title",
+      "value": "Daily trends"
+    },
+    {
+      "name": "settings_main_hourly_trends_title",
+      "value": "Hourly trends"
+    },
+    {
+      "name": "settings_main_section_options",
+      "value": "Options"
+    },
+    {
+      "name": "settings_main_threshold_lines_on_charts",
+      "value": "Threshold lines on charts"
+    },
+    {
+      "name": "settings_main_section_animations",
+      "value": "Animations"
+    },
+    {
+      "name": "settings_main_background_title",
+      "value": "Weather-based background"
+    },
+    {
+      "name": "settings_main_background_animation_title",
+      "value": "Background animation"
+    },
+    {
+      "name": "settings_main_background_animation_enabled",
+      "value": "Enabled"
+    },
+    {
+      "name": "settings_main_background_animation_disabled",
+      "value": "Disabled"
+    },
+    {
+      "name": "settings_main_gravity_sensor_switch",
+      "value": "Gravity sensor"
+    },
+    {
+      "name": "settings_main_cards_fade_in_switch",
+      "value": "Blocks fade in"
+    },
+    {
+      "name": "settings_main_cards_other_element_animations_switch",
+      "value": "Other element animations"
+    },
+    {
+      "name": "settings_notifications",
+      "value": "Notifications"
+    },
+    {
+      "name": "settings_notifications_summary",
+      "value": "Notifications of weather alerts, precipitations or forecast for the first location"
+    },
+    {
+      "name": "settings_notifications_app_updates_check",
+      "value": "Notifications of app updates"
+    },
+    {
+      "name": "settings_notifications_permission",
+      "value": "Notification permission required"
+    },
+    {
+      "name": "settings_notifications_permission_summary",
+      "value": "Needed to notify about alerts, forecasts and app updates. %s"
+    },
+    {
+      "name": "settings_notifications_section_general",
+      "value": "@string/settings_section_general"
+    },
+    {
+      "name": "settings_notifications_alerts_title",
+      "value": "Notifications of severe weather alerts"
+    },
+    {
+      "name": "settings_notifications_precipitations_title",
+      "value": "Notifications of precipitations"
+    },
+    {
+      "name": "settings_notifications_section_forecast",
+      "value": "Forecast"
+    },
+    {
+      "name": "settings_notifications_forecast_today_title",
+      "value": "Notification for the day’s forecast"
+    },
+    {
+      "name": "settings_notifications_forecast_time_today_title",
+      "value": "Notification time for the day’s forecast"
+    },
+    {
+      "name": "settings_notifications_forecast_tomorrow_title",
+      "value": "Notification for next-day forecast"
+    },
+    {
+      "name": "settings_notifications_forecast_time_tomorrow_title",
+      "value": "Notification time for next-day forecast"
+    },
+    {
+      "name": "settings_modules",
+      "value": "External modules"
+    },
+    {
+      "name": "settings_modules_summary",
+      "value": "Widgets, notification widget, wallpaper, data sharing with other apps"
+    },
+    {
+      "name": "settings_modules_section_general",
+      "value": "@string/settings_section_general"
+    },
+    {
+      "name": "settings_modules_live_wallpaper_title",
+      "value": "Live wallpaper"
+    },
+    {
+      "name": "settings_modules_live_wallpaper_summary",
+      "value": "Set a weather animation as wallpaper"
+    },
+    {
+      "name": "settings_modules_live_wallpaper_error",
+      "value": "Couldn’t launch wallpaper chooser. You can still enable %s wallpaper by choosing “Live Wallpaper” in your home screen wallpaper picker."
+    },
+    {
+      "name": "settings_modules_week_icon_mode_title",
+      "value": "Icon to display in weekly views"
+    },
+    {
+      "name": "settings_modules_monochrome_icons_title",
+      "value": "Monochrome icons"
+    },
+    {
+      "name": "settings_modules_section_widgets_in_use",
+      "value": "Widgets in use"
+    },
+    {
+      "name": "settings_modules_configure_widget_summary",
+      "value": "Configure this widget"
+    },
+    {
+      "name": "settings_modules_section_notification_widget",
+      "value": "Notification widget"
+    },
+    {
+      "name": "settings_modules_notification_permission_summary",
+      "value": "Needed to show the notification widget. %s"
+    },
+    {
+      "name": "settings_modules_notification_widget_title",
+      "value": "Notification widget"
+    },
+    {
+      "name": "settings_modules_notification_persistent_switch",
+      "value": "Persistent"
+    },
+    {
+      "name": "settings_modules_notification_style_title",
+      "value": "Style"
+    },
+    {
+      "name": "settings_modules_notification_temp_icon_switch",
+      "value": "Temperature as status bar icon"
+    },
+    {
+      "name": "settings_modules_notification_feels_like_switch",
+      "value": "Use feels like temperature"
+    },
+    {
+      "name": "settings_modules_broadcast_title",
+      "value": "Data sharing"
+    },
+    {
+      "name": "settings_modules_broadcast_send_data_title",
+      "value": "Send %s data"
+    },
+    {
+      "name": "settings_modules_broadcast_send_data_summary_empty",
+      "value": "No compatible packages found"
+    },
+    {
+      "name": "about_privacy_policy",
+      "value": "Privacy policy"
+    },
+    {
+      "name": "settings_debug",
+      "value": "Debug"
+    },
+    {
+      "name": "settings_debug_notification_permission",
+      "value": "Needed to notify about crash logs and failed weather updates. %s"
+    },
+    {
+      "name": "settings_debug_summary",
+      "value": "Crash logs"
+    },
+    {
+      "name": "settings_debug_dump_crash_logs_title",
+      "value": "Share crash logs"
+    },
+    {
+      "name": "settings_debug_dump_crash_logs_summary",
+      "value": "Saves error logs to a file for sharing with the developers"
+    },
+    {
+      "name": "settings_debug_dump_crash_logs_saved",
+      "value": "Crash logs saved"
+    },
+    {
+      "name": "settings_debug_dump_crash_logs_tap_to_open",
+      "value": "Tap to open"
+    },
+    {
+      "name": "settings_debug_section_unit_formatting",
+      "value": "Unit formatting"
+    },
+    {
+      "name": "settings_debug_use_numberformatter",
+      "value": "Use NumberFormatter when possible"
+    },
+    {
+      "name": "settings_debug_use_measureformat",
+      "value": "Use MeasureFormat when possible"
+    },
+    {
+      "name": "settings_debug_force_weather_update",
+      "value": "Force weather update"
+    },
+    {
+      "name": "settings_debug_section_refresh_error",
+      "value": "Trigger refresh errors"
+    },
+    {
+      "name": "settings_changes_apply_after_restart",
+      "value": "Changes will take effect after restart"
+    },
+    {
+      "name": "settings_items_drag_to_sort",
+      "value": "Tap to drag the list items to sort"
+    },
+    {
+      "name": "settings_item_delete",
+      "value": "Delete this item"
+    },
+    {
+      "name": "settings_enabled",
+      "value": "Enabled"
+    },
+    {
+      "name": "settings_disabled",
+      "value": "Disabled"
+    },
+    {
+      "name": "settings_unavailable_no_background_updates",
+      "value": "Unavailable, enable background updates first"
+    },
+    {
+      "name": "settings_unavailable_no_animations",
+      "value": "Unavailable, enable animations in Android settings first"
+    },
+    {
+      "name": "settings_automatic",
+      "value": "Automatic"
+    },
+    {
+      "name": "settings_follow_system",
+      "value": "Follow system"
+    },
+    {
+      "name": "settings_regional_preference",
+      "value": "Regional preference"
+    },
+    {
+      "name": "settings_none",
+      "value": "None"
+    },
+    {
+      "name": "settings_color_day_night",
+      "value": "Day / Night"
+    },
+    {
+      "name": "settings_color_app",
+      "value": "Follow app"
+    },
+    {
+      "name": "settings_color_day_always",
+      "value": "Always day"
+    },
+    {
+      "name": "settings_color_night_always",
+      "value": "Always night"
+    },
+    {
+      "name": "settings_color_light",
+      "value": "Light"
+    },
+    {
+      "name": "settings_color_grey",
+      "value": "Grey"
+    },
+    {
+      "name": "settings_color_dark",
+      "value": "Dark"
+    },
+    {
+      "name": "settings_invalid_syntax",
+      "value": "Invalid syntax"
+    },
+    {
+      "name": "notification_refreshed_at",
+      "value": "Refreshed at"
+    },
+    {
+      "name": "notification_channel_alerts",
+      "value": "Alerts"
+    },
+    {
+      "name": "notification_channel_forecast",
+      "value": "Forecast"
+    },
+    {
+      "name": "notification_channel_widget",
+      "value": "Widget"
+    },
+    {
+      "name": "notification_channel_background_services",
+      "value": "Background services"
+    },
+    {
+      "name": "notification_channel_crash_logs",
+      "value": "Crash logs"
+    },
+    {
+      "name": "notification_channel_app_updates",
+      "value": "App updates"
+    },
+    {
+      "name": "notification_running_in_background",
+      "value": "Running in background to keep updating"
+    },
+    {
+      "name": "notification_updating_weather_data",
+      "value": "Updating weather data (%1$d/%2$d)"
+    },
+    {
+      "name": "notification_precipitation_starting",
+      "value": "Precipitation soon"
+    },
+    {
+      "name": "notification_precipitation_starting_desc",
+      "value": "Expected to start at %s"
+    },
+    {
+      "name": "notification_precipitation_continuing",
+      "value": "Precipitation"
+    },
+    {
+      "name": "notification_precipitation_continuing_desc",
+      "value": "Expected to continue until at least %s"
+    },
+    {
+      "name": "notification_precipitation_stopping",
+      "value": "Precipitation stopping soon"
+    },
+    {
+      "name": "notification_precipitation_stopping_desc",
+      "value": "Expected to stop at %s"
+    },
+    {
+      "name": "notification_style_native",
+      "value": "Native"
+    },
+    {
+      "name": "notification_style_cities",
+      "value": "Cities"
+    },
+    {
+      "name": "notification_app_update_available",
+      "value": "New version available!"
+    },
+    {
+      "name": "about_app",
+      "value": "About app"
+    },
+    {
+      "name": "about_check_for_app_updates",
+      "value": "Check for app updates"
+    },
+    {
+      "name": "about_no_new_updates",
+      "value": "No new updates available"
+    },
+    {
+      "name": "about_update_check_eol",
+      "value": "This Android version is no longer supported"
+    },
+    {
+      "name": "about_contact",
+      "value": "Contact"
+    },
+    {
+      "name": "about_matrix",
+      "value": "Matrix room"
+    },
+    {
+      "name": "about_source_code",
+      "value": "Source code"
+    },
+    {
+      "name": "about_dependencies",
+      "value": "Dependencies"
+    },
+    {
+      "name": "about_contributors",
+      "value": "Contributors"
+    },
+    {
+      "name": "about_translators",
+      "value": "Translators"
+    },
+    {
+      "name": "about_contribution_WangDaYeeeeee",
+      "value": "Developer of the original project Geometric Weather"
+    },
+    {
+      "name": "about_contribution_designer",
+      "value": "Logo designer"
+    },
+    {
+      "name": "about_open_link_message",
+      "value": "Open %s?"
+    },
+    {
+      "name": "content_provider_permission_label",
+      "value": "Read Breezy Weather data"
+    },
+    {
+      "name": "content_provider_permission_description",
+      "value": "get weather information from Breezy Weather, including the coordinates of your locations, such as your current location if you added it"
+    },
+    {
+      "name": "common_weather_text_clear_sky",
+      "value": "Clear sky"
+    },
+    {
+      "name": "common_weather_text_mostly_clear",
+      "value": "Mostly clear"
+    },
+    {
+      "name": "common_weather_text_partly_cloudy",
+      "value": "Partly cloudy"
+    },
+    {
+      "name": "common_weather_text_mostly_cloudy",
+      "value": "Mostly cloudy"
+    },
+    {
+      "name": "common_weather_text_cloudy",
+      "value": "Cloudy"
+    },
+    {
+      "name": "common_weather_text_overcast",
+      "value": "Overcast"
+    },
+    {
+      "name": "common_weather_text_fog",
+      "value": "Fog"
+    },
+    {
+      "name": "common_weather_text_rain",
+      "value": "Rain"
+    },
+    {
+      "name": "common_weather_text_rain_light",
+      "value": "Light rain"
+    },
+    {
+      "name": "common_weather_text_rain_moderate",
+      "value": "Moderate rain"
+    },
+    {
+      "name": "common_weather_text_rain_heavy",
+      "value": "Heavy rain"
+    },
+    {
+      "name": "common_weather_text_rain_showers",
+      "value": "Rain showers"
+    },
+    {
+      "name": "common_weather_text_rain_showers_light",
+      "value": "Light rain showers"
+    },
+    {
+      "name": "common_weather_text_rain_showers_moderate",
+      "value": "Moderate rain showers"
+    },
+    {
+      "name": "common_weather_text_rain_showers_heavy",
+      "value": "Heavy rain showers"
+    },
+    {
+      "name": "common_weather_text_rain_freezing",
+      "value": "Freezing rain"
+    },
+    {
+      "name": "common_weather_text_rain_freezing_light",
+      "value": "Light freezing rain"
+    },
+    {
+      "name": "common_weather_text_rain_freezing_heavy",
+      "value": "Heavy freezing rain"
+    },
+    {
+      "name": "common_weather_text_rain_snow_mixed",
+      "value": "Rain and snow mixed"
+    },
+    {
+      "name": "common_weather_text_rain_snow_mixed_light",
+      "value": "Light rain and snow mixed"
+    },
+    {
+      "name": "common_weather_text_rain_snow_mixed_heavy",
+      "value": "Heavy rain and snow mixed"
+    },
+    {
+      "name": "common_weather_text_rain_snow_mixed_showers",
+      "value": "Rain and snow mixed showers"
+    },
+    {
+      "name": "common_weather_text_rain_snow_mixed_showers_light",
+      "value": "Light rain and snow mixed showers"
+    },
+    {
+      "name": "common_weather_text_rain_snow_mixed_showers_heavy",
+      "value": "Heavy rain and snow mixed showers"
+    },
+    {
+      "name": "common_weather_text_snow",
+      "value": "Snow"
+    },
+    {
+      "name": "common_weather_text_snow_light",
+      "value": "Light snow"
+    },
+    {
+      "name": "common_weather_text_snow_moderate",
+      "value": "Moderate snow"
+    },
+    {
+      "name": "common_weather_text_snow_heavy",
+      "value": "Heavy snow"
+    },
+    {
+      "name": "common_weather_text_snow_showers",
+      "value": "Snow showers"
+    },
+    {
+      "name": "common_weather_text_snow_showers_light",
+      "value": "Light snow showers"
+    },
+    {
+      "name": "common_weather_text_snow_showers_heavy",
+      "value": "Heavy snow showers"
+    },
+    {
+      "name": "common_weather_text_snow_grains",
+      "value": "Snow grains"
+    },
+    {
+      "name": "common_weather_text_drizzle",
+      "value": "Drizzle"
+    },
+    {
+      "name": "common_weather_text_drizzle_light",
+      "value": "Light drizzle"
+    },
+    {
+      "name": "common_weather_text_drizzle_moderate",
+      "value": "Moderate drizzle"
+    },
+    {
+      "name": "common_weather_text_drizzle_heavy",
+      "value": "Heavy drizzle"
+    },
+    {
+      "name": "common_weather_text_drizzle_freezing",
+      "value": "Freezing drizzle"
+    },
+    {
+      "name": "common_weather_text_drizzle_freezing_light",
+      "value": "Light freezing drizzle"
+    },
+    {
+      "name": "common_weather_text_drizzle_freezing_heavy",
+      "value": "Heavy freezing drizzle"
+    },
+    {
+      "name": "common_weather_text_sand_storm",
+      "value": "Sand storm"
+    },
+    {
+      "name": "common_weather_text_mist",
+      "value": "Mist"
+    },
+    {
+      "name": "common_weather_text_dry",
+      "value": "Dry"
+    },
+    {
+      "name": "common_weather_text_humid",
+      "value": "Humid"
+    },
+    {
+      "name": "common_weather_text_hot",
+      "value": "Hot"
+    },
+    {
+      "name": "common_weather_text_warm",
+      "value": "Warm"
+    },
+    {
+      "name": "common_weather_text_cool",
+      "value": "Cool"
+    },
+    {
+      "name": "common_weather_text_cold",
+      "value": "Cold"
+    },
+    {
+      "name": "common_weather_text_smoke",
+      "value": "Smoke"
+    },
+    {
+      "name": "common_weather_text_dust",
+      "value": "Dust"
+    },
+    {
+      "name": "common_weather_text_dust_storm",
+      "value": "Dust storm"
+    },
+    {
+      "name": "common_weather_text_frost",
+      "value": "Frost"
+    },
+    {
+      "name": "common_weather_text_squall",
+      "value": "Squall"
+    },
+    {
+      "name": "common_weather_text_tornado",
+      "value": "Tornado"
+    },
+    {
+      "name": "common_weather_text_blowing_snow",
+      "value": "Blowing snow"
+    },
+    {
+      "name": "common_weather_text_drifting_snow",
+      "value": "Drifting snow"
+    },
+    {
+      "name": "common_weather_text_glaze",
+      "value": "Glaze"
+    },
+    {
+      "name": "weather_kind_clear",
+      "value": "@string/common_weather_text_clear_sky"
+    },
+    {
+      "name": "weather_kind_partly_cloudy",
+      "value": "@string/common_weather_text_partly_cloudy"
+    },
+    {
+      "name": "weather_kind_cloudy",
+      "value": "@string/common_weather_text_cloudy"
+    },
+    {
+      "name": "weather_kind_rain",
+      "value": "@string/common_weather_text_rain"
+    },
+    {
+      "name": "weather_kind_snow",
+      "value": "@string/common_weather_text_snow"
+    },
+    {
+      "name": "weather_kind_sleet",
+      "value": "@string/common_weather_text_rain_snow_mixed"
+    },
+    {
+      "name": "weather_kind_hail",
+      "value": "Hail"
+    },
+    {
+      "name": "weather_kind_fog",
+      "value": "@string/common_weather_text_fog"
+    },
+    {
+      "name": "weather_kind_haze",
+      "value": "Haze"
+    },
+    {
+      "name": "weather_kind_thunder",
+      "value": "Thunder"
+    },
+    {
+      "name": "weather_kind_thunderstorm",
+      "value": "Thunderstorm"
+    },
+    {
+      "name": "weather_kind_wind",
+      "value": "Wind"
+    },
+    {
+      "name": "openmeteo_weather_text_clear_sky",
+      "value": "@string/common_weather_text_clear_sky"
+    },
+    {
+      "name": "openmeteo_weather_text_mainly_clear",
+      "value": "@string/common_weather_text_mostly_clear"
+    },
+    {
+      "name": "openmeteo_weather_text_partly_cloudy",
+      "value": "@string/common_weather_text_partly_cloudy"
+    },
+    {
+      "name": "openmeteo_weather_text_overcast",
+      "value": "@string/common_weather_text_overcast"
+    },
+    {
+      "name": "openmeteo_weather_text_fog",
+      "value": "@string/common_weather_text_fog"
+    },
+    {
+      "name": "openmeteo_weather_text_depositing_rime_fog",
+      "value": "Depositing rime fog"
+    },
+    {
+      "name": "openmeteo_weather_text_drizzle_light_intensity",
+      "value": "@string/common_weather_text_drizzle_light"
+    },
+    {
+      "name": "openmeteo_weather_text_drizzle_moderate_intensity",
+      "value": "@string/common_weather_text_drizzle_moderate"
+    },
+    {
+      "name": "openmeteo_weather_text_drizzle_dense_intensity",
+      "value": "@string/common_weather_text_drizzle_heavy"
+    },
+    {
+      "name": "openmeteo_weather_text_freezing_drizzle_light_intensity",
+      "value": "@string/common_weather_text_drizzle_freezing_light"
+    },
+    {
+      "name": "openmeteo_weather_text_freezing_drizzle_dense_intensity",
+      "value": "@string/common_weather_text_drizzle_freezing_heavy"
+    },
+    {
+      "name": "openmeteo_weather_text_rain_slight_intensity",
+      "value": "@string/common_weather_text_rain_light"
+    },
+    {
+      "name": "openmeteo_weather_text_rain_moderate_intensity",
+      "value": "@string/common_weather_text_rain_moderate"
+    },
+    {
+      "name": "openmeteo_weather_text_rain_heavy_intensity",
+      "value": "@string/common_weather_text_rain_heavy"
+    },
+    {
+      "name": "openmeteo_weather_text_freezing_rain_light_intensity",
+      "value": "@string/common_weather_text_rain_freezing_light"
+    },
+    {
+      "name": "openmeteo_weather_text_freezing_rain_heavy_intensity",
+      "value": "@string/common_weather_text_rain_freezing_heavy"
+    },
+    {
+      "name": "openmeteo_weather_text_snow_slight_intensity",
+      "value": "@string/common_weather_text_snow_light"
+    },
+    {
+      "name": "openmeteo_weather_text_snow_moderate_intensity",
+      "value": "@string/common_weather_text_snow_moderate"
+    },
+    {
+      "name": "openmeteo_weather_text_snow_heavy_intensity",
+      "value": "@string/common_weather_text_snow_heavy"
+    },
+    {
+      "name": "openmeteo_weather_text_snow_grains",
+      "value": "@string/common_weather_text_snow_grains"
+    },
+    {
+      "name": "openmeteo_weather_text_rain_showers_slight",
+      "value": "@string/common_weather_text_rain_showers_light"
+    },
+    {
+      "name": "openmeteo_weather_text_rain_showers_moderate",
+      "value": "@string/common_weather_text_rain_showers_moderate"
+    },
+    {
+      "name": "openmeteo_weather_text_rain_showers_violent",
+      "value": "@string/common_weather_text_rain_showers_heavy"
+    },
+    {
+      "name": "openmeteo_weather_text_snow_showers_slight",
+      "value": "@string/common_weather_text_snow_showers_light"
+    },
+    {
+      "name": "openmeteo_weather_text_snow_showers_heavy",
+      "value": "@string/common_weather_text_snow_showers_heavy"
+    },
+    {
+      "name": "openmeteo_weather_text_thunderstorm_slight_or_moderate",
+      "value": "Thunderstorm slight or moderate"
+    },
+    {
+      "name": "openmeteo_weather_text_thunderstorm_with_slight_hail",
+      "value": "Thunderstorm with slight hail"
+    },
+    {
+      "name": "openmeteo_weather_text_thunderstorm_with_heavy_hail",
+      "value": "Thunderstorm with heavy hail"
+    },
+    {
+      "name": "metno_weather_text_clearsky",
+      "value": "@string/common_weather_text_clear_sky"
+    },
+    {
+      "name": "metno_weather_text_cloudy",
+      "value": "@string/common_weather_text_cloudy"
+    },
+    {
+      "name": "metno_weather_text_fair",
+      "value": "@string/common_weather_text_mostly_clear"
+    },
+    {
+      "name": "metno_weather_text_fog",
+      "value": "@string/common_weather_text_fog"
+    },
+    {
+      "name": "metno_weather_text_heavyrain",
+      "value": "@string/common_weather_text_rain_heavy"
+    },
+    {
+      "name": "metno_weather_text_heavyrainshowers",
+      "value": "@string/common_weather_text_rain_showers_heavy"
+    },
+    {
+      "name": "metno_weather_text_heavysleet",
+      "value": "@string/common_weather_text_rain_snow_mixed_heavy"
+    },
+    {
+      "name": "metno_weather_text_heavysleetshowers",
+      "value": "@string/common_weather_text_rain_snow_mixed_showers_heavy"
+    },
+    {
+      "name": "metno_weather_text_heavysnow",
+      "value": "@string/common_weather_text_snow_heavy"
+    },
+    {
+      "name": "metno_weather_text_heavysnowshowers",
+      "value": "@string/common_weather_text_snow_showers_heavy"
+    },
+    {
+      "name": "metno_weather_text_lightrain",
+      "value": "@string/common_weather_text_rain_light"
+    },
+    {
+      "name": "metno_weather_text_lightrainshowers",
+      "value": "@string/common_weather_text_rain_showers_light"
+    },
+    {
+      "name": "metno_weather_text_lightsleet",
+      "value": "@string/common_weather_text_rain_snow_mixed_light"
+    },
+    {
+      "name": "metno_weather_text_lightsleetshowers",
+      "value": "@string/common_weather_text_rain_snow_mixed_showers_heavy"
+    },
+    {
+      "name": "metno_weather_text_lightsnow",
+      "value": "@string/common_weather_text_snow_light"
+    },
+    {
+      "name": "metno_weather_text_lightsnowshowers",
+      "value": "@string/common_weather_text_snow_showers_light"
+    },
+    {
+      "name": "metno_weather_text_partlycloudy",
+      "value": "@string/common_weather_text_partly_cloudy"
+    },
+    {
+      "name": "metno_weather_text_rain",
+      "value": "@string/common_weather_text_rain"
+    },
+    {
+      "name": "metno_weather_text_rainshowers",
+      "value": "@string/common_weather_text_rain_showers"
+    },
+    {
+      "name": "metno_weather_text_sleet",
+      "value": "@string/common_weather_text_rain_snow_mixed"
+    },
+    {
+      "name": "metno_weather_text_sleetshowers",
+      "value": "@string/common_weather_text_rain_snow_mixed_showers"
+    },
+    {
+      "name": "metno_weather_text_snow",
+      "value": "@string/common_weather_text_snow"
+    },
+    {
+      "name": "metno_weather_text_snowshowers",
+      "value": "@string/common_weather_text_snow_showers"
+    },
+    {
+      "name": "meteoam_weather_text_clear_sky",
+      "value": "@string/common_weather_text_clear_sky"
+    },
+    {
+      "name": "meteoam_weather_text_mainly_cloudy",
+      "value": "@string/common_weather_text_mostly_cloudy"
+    },
+    {
+      "name": "meteoam_weather_text_partly_cloudy",
+      "value": "@string/common_weather_text_partly_cloudy"
+    },
+    {
+      "name": "meteoam_weather_text_cloudy",
+      "value": "@string/common_weather_text_cloudy"
+    },
+    {
+      "name": "meteoam_weather_text_overcast",
+      "value": "@string/common_weather_text_overcast"
+    },
+    {
+      "name": "meteoam_weather_text_rain_light",
+      "value": "@string/common_weather_text_rain_light"
+    },
+    {
+      "name": "meteoam_weather_text_rain_heavy",
+      "value": "@string/common_weather_text_rain_heavy"
+    },
+    {
+      "name": "meteoam_weather_text_rain_snow_mixed",
+      "value": "@string/common_weather_text_rain_snow_mixed"
+    },
+    {
+      "name": "meteoam_weather_text_rain_freezing",
+      "value": "@string/common_weather_text_rain_freezing"
+    },
+    {
+      "name": "meteoam_weather_text_fog",
+      "value": "@string/common_weather_text_fog"
+    },
+    {
+      "name": "meteoam_weather_text_snow",
+      "value": "@string/common_weather_text_snow"
+    },
+    {
+      "name": "meteoam_weather_text_thunderstorm",
+      "value": "@string/weather_kind_thunderstorm"
+    },
+    {
+      "name": "meteoam_weather_text_haze",
+      "value": "@string/weather_kind_haze"
+    },
+    {
+      "name": "meteoam_weather_text_hail",
+      "value": "@string/weather_kind_hail"
+    },
+    {
+      "name": "meteoam_weather_text_tornado_watersprout",
+      "value": "Tornado or waterspout"
+    },
+    {
+      "name": "meteoam_weather_text_smoke",
+      "value": "@string/common_weather_text_smoke"
+    },
+    {
+      "name": "meteoam_weather_text_sand_storm",
+      "value": "@string/common_weather_text_sand_storm"
+    },
+    {
+      "name": "metno_weather_text_andthunder",
+      "value": "%s and thunder"
+    },
+    {
+      "name": "hko_weather_text_sunny",
+      "value": "@string/common_weather_text_clear_sky"
+    },
+    {
+      "name": "hko_weather_text_sunny_periods",
+      "value": "Sunny periods"
+    },
+    {
+      "name": "hko_weather_text_sunny_intervals",
+      "value": "Sunny intervals"
+    },
+    {
+      "name": "hko_weather_text_sunny_periods_with_a_few_showers",
+      "value": "Sunny periods with a few showers"
+    },
+    {
+      "name": "hko_weather_text_sunny_intervals_with_showers",
+      "value": "Sunny intervals with showers"
+    },
+    {
+      "name": "hko_weather_text_cloudy",
+      "value": "@string/common_weather_text_cloudy"
+    },
+    {
+      "name": "hko_weather_text_overcast",
+      "value": "@string/common_weather_text_overcast"
+    },
+    {
+      "name": "hko_weather_text_light_rain",
+      "value": "@string/common_weather_text_rain_light"
+    },
+    {
+      "name": "hko_weather_text_rain",
+      "value": "@string/common_weather_text_rain"
+    },
+    {
+      "name": "hko_weather_text_heavy_rain",
+      "value": "@string/common_weather_text_rain_heavy"
+    },
+    {
+      "name": "hko_weather_text_thunderstorms",
+      "value": "@string/weather_kind_thunderstorm"
+    },
+    {
+      "name": "hko_weather_text_fine",
+      "value": "@string/common_weather_text_clear_sky"
+    },
+    {
+      "name": "hko_weather_text_mainly_cloudy",
+      "value": "@string/common_weather_text_mostly_cloudy"
+    },
+    {
+      "name": "hko_weather_text_mainly_fine",
+      "value": "@string/common_weather_text_mostly_clear"
+    },
+    {
+      "name": "hko_weather_text_windy",
+      "value": "@string/weather_kind_wind"
+    },
+    {
+      "name": "hko_weather_text_dry",
+      "value": "@string/common_weather_text_dry"
+    },
+    {
+      "name": "hko_weather_text_humid",
+      "value": "@string/common_weather_text_humid"
+    },
+    {
+      "name": "hko_weather_text_fog",
+      "value": "@string/weather_kind_fog"
+    },
+    {
+      "name": "hko_weather_text_mist",
+      "value": "@string/common_weather_text_mist"
+    },
+    {
+      "name": "hko_weather_text_haze",
+      "value": "@string/weather_kind_haze"
+    },
+    {
+      "name": "hko_weather_text_hot",
+      "value": "@string/common_weather_text_hot"
+    },
+    {
+      "name": "hko_weather_text_warm",
+      "value": "@string/common_weather_text_warm"
+    },
+    {
+      "name": "hko_weather_text_cool",
+      "value": "@string/common_weather_text_cool"
+    },
+    {
+      "name": "hko_weather_text_cold",
+      "value": "@string/common_weather_text_cold"
+    },
+    {
+      "name": "hko_warning_text_tropical_cyclone_1",
+      "value": "Standby Signal No. 1"
+    },
+    {
+      "name": "hko_warning_text_tropical_cyclone_3",
+      "value": "Strong Wind Signal No. 3"
+    },
+    {
+      "name": "hko_warning_text_tropical_cyclone_8_northeast",
+      "value": "No. 8 Northeast Gale or Storm Signal"
+    },
+    {
+      "name": "hko_warning_text_tropical_cyclone_8_northwest",
+      "value": "No. 8 Northwest Gale or Storm Signal"
+    },
+    {
+      "name": "hko_warning_text_tropical_cyclone_8_southeast",
+      "value": "No. 8 Southeast Gale or Storm Signal"
+    },
+    {
+      "name": "hko_warning_text_tropical_cyclone_8_southwest",
+      "value": "No. 8 Southwest Gale or Storm Signal"
+    },
+    {
+      "name": "hko_warning_text_tropical_cyclone_9",
+      "value": "Increasing Gale or Storm Signal No. 9"
+    },
+    {
+      "name": "hko_warning_text_tropical_cyclone_10",
+      "value": "Hurricane Signal No. 10"
+    },
+    {
+      "name": "hko_warning_text_tropical_cyclone_pre_8",
+      "value": "Pre-8 Tropical Cyclone Special Announcement"
+    },
+    {
+      "name": "hko_warning_text_rainstorm_amber",
+      "value": "Amber Rainstorm Warning Signal"
+    },
+    {
+      "name": "hko_warning_text_rainstorm_red",
+      "value": "Red Rainstorm Warning Signal"
+    },
+    {
+      "name": "hko_warning_text_rainstorm_black",
+      "value": "Black Rainstorm Warning Signal"
+    },
+    {
+      "name": "hko_warning_text_fire_yellow",
+      "value": "Yellow Fire Danger Warning"
+    },
+    {
+      "name": "hko_warning_text_fire_red",
+      "value": "Red Fire Danger Warning"
+    },
+    {
+      "name": "hko_warning_text_thunderstorm",
+      "value": "Thunderstorm Warning"
+    },
+    {
+      "name": "hko_warning_text_flooding_northern_nt",
+      "value": "Special Announcement on Flooding in Northern New Territories"
+    },
+    {
+      "name": "hko_warning_text_landslip",
+      "value": "Landslip Warning"
+    },
+    {
+      "name": "hko_warning_text_strong_monsoon",
+      "value": "Strong Monsoon Signal"
+    },
+    {
+      "name": "hko_warning_text_frost",
+      "value": "Frost Warning"
+    },
+    {
+      "name": "hko_warning_text_cold",
+      "value": "Cold Weather Warning"
+    },
+    {
+      "name": "hko_warning_text_very_hot",
+      "value": "Very Hot Weather Warning"
+    },
+    {
+      "name": "hko_warning_text_tsunami",
+      "value": "Tsunami Warning"
+    },
+    {
+      "name": "hko_warning_text_fire_yellow_description",
+      "value": "The Fire Danger Warning is Yellow and the fire risk is High."
+    },
+    {
+      "name": "hko_warning_text_fire_red_description",
+      "value": "The Fire Danger Warning is Red and the fire risk is Extreme."
+    },
+    {
+      "name": "smg_warning_text_tropical_cyclone_1",
+      "value": "Signal No.1"
+    },
+    {
+      "name": "smg_warning_text_tropical_cyclone_3",
+      "value": "Signal No.3"
+    },
+    {
+      "name": "smg_warning_text_tropical_cyclone_8_northeast",
+      "value": "Signal No.8NE"
+    },
+    {
+      "name": "smg_warning_text_tropical_cyclone_8_northwest",
+      "value": "Signal No.8NW"
+    },
+    {
+      "name": "smg_warning_text_tropical_cyclone_8_southeast",
+      "value": "Signal No.8SE"
+    },
+    {
+      "name": "smg_warning_text_tropical_cyclone_8_southwest",
+      "value": "Signal No.8SW"
+    },
+    {
+      "name": "smg_warning_text_tropical_cyclone_9",
+      "value": "Signal No.9"
+    },
+    {
+      "name": "smg_warning_text_tropical_cyclone_10",
+      "value": "Signal No.10"
+    },
+    {
+      "name": "smg_warning_text_rainstorm_yellow",
+      "value": "Yellow Rainstorm Warning Signal"
+    },
+    {
+      "name": "smg_warning_text_rainstorm_red",
+      "value": "Red Rainstorm Warning Signal"
+    },
+    {
+      "name": "smg_warning_text_rainstorm_black",
+      "value": "Black Rainstorm Warning Signal"
+    },
+    {
+      "name": "smg_warning_text_strong_monsoon",
+      "value": "Strong Monsoon Signal"
+    },
+    {
+      "name": "smg_warning_text_thunderstorm",
+      "value": "Thunderstorm Warning"
+    },
+    {
+      "name": "smg_warning_text_storm_surge_blue",
+      "value": "Blue Storm Surge Warning"
+    },
+    {
+      "name": "smg_warning_text_storm_surge_yellow",
+      "value": "Yellow Storm Surge Warning"
+    },
+    {
+      "name": "smg_warning_text_storm_surge_orange",
+      "value": "Orange Storm Surge Warning"
+    },
+    {
+      "name": "smg_warning_text_storm_surge_red",
+      "value": "Red Storm Surge Warning"
+    },
+    {
+      "name": "smg_warning_text_storm_surge_black",
+      "value": "Black Storm Surge Warning"
+    },
+    {
+      "name": "smg_warning_text_tsunami",
+      "value": "Tsunami Warning Signal"
+    },
+    {
+      "name": "meteolux_warning_text_wind",
+      "value": "Wind warning"
+    },
+    {
+      "name": "meteolux_warning_text_rain",
+      "value": "Rain warning"
+    },
+    {
+      "name": "meteolux_warning_text_snow",
+      "value": "Snow warning"
+    },
+    {
+      "name": "meteolux_warning_text_black_ice",
+      "value": "Black ice warning"
+    },
+    {
+      "name": "meteolux_warning_text_thunderstorm",
+      "value": "Thunderstorm warning"
+    },
+    {
+      "name": "meteolux_warning_text_heat",
+      "value": "Heat warning"
+    },
+    {
+      "name": "meteolux_warning_text_cold",
+      "value": "Cold warning"
+    },
+    {
+      "name": "meteolux_warning_text_flood",
+      "value": "Flood warning*"
+    },
+    {
+      "name": "meteolux_warning_text_ozone",
+      "value": "Ozone in the air*"
+    },
+    {
+      "name": "meteolux_warning_text_pm",
+      "value": "Particle pollution (PM) in the air*"
+    },
+    {
+      "name": "meteolux_warning_text_level_2",
+      "value": "Potential danger"
+    },
+    {
+      "name": "meteolux_warning_text_level_3",
+      "value": "Danger"
+    },
+    {
+      "name": "meteolux_warning_text_level_4",
+      "value": "Significant danger"
+    },
+    {
+      "name": "jma_warning_text_heavy_rain_emergency",
+      "value": "Heavy rain emergency warning"
+    },
+    {
+      "name": "jma_warning_text_heavy_rain_warning",
+      "value": "Heavy rain warning"
+    },
+    {
+      "name": "jma_warning_text_heavy_rain_advisory",
+      "value": "Heavy rain advisory"
+    },
+    {
+      "name": "jma_warning_text_flood_warning",
+      "value": "Flood warning"
+    },
+    {
+      "name": "jma_warning_text_flood_advisory",
+      "value": "Flood advisory"
+    },
+    {
+      "name": "jma_warning_text_storm_emergency",
+      "value": "Storm emergency warning"
+    },
+    {
+      "name": "jma_warning_text_storm_warning",
+      "value": "Storm warning"
+    },
+    {
+      "name": "jma_warning_text_gale_advisory",
+      "value": "Gale advisory"
+    },
+    {
+      "name": "jma_warning_text_snowstorm_emergency",
+      "value": "Snowstorm emergency warning"
+    },
+    {
+      "name": "jma_warning_text_snowstorm_warning",
+      "value": "Snowstorm warning"
+    },
+    {
+      "name": "jma_warning_text_gale_and_snow_advisory",
+      "value": "Gale and snow advisory"
+    },
+    {
+      "name": "jma_warning_text_heavy_snow_emergency",
+      "value": "Heavy snow emergency warning"
+    },
+    {
+      "name": "jma_warning_text_heavy_snow_warning",
+      "value": "Heavy snow warning"
+    },
+    {
+      "name": "jma_warning_text_heavy_snow_advisory",
+      "value": "Heavy snow advisory"
+    },
+    {
+      "name": "jma_warning_text_high_wave_emergency",
+      "value": "High wave emergency warning"
+    },
+    {
+      "name": "jma_warning_text_high_wave_warning",
+      "value": "High wave warning"
+    },
+    {
+      "name": "jma_warning_text_high_wave_advisory",
+      "value": "High wave advisory"
+    },
+    {
+      "name": "jma_warning_text_storm_surge_emergency",
+      "value": "Storm surge emergency warning"
+    },
+    {
+      "name": "jma_warning_text_storm_surge_warning",
+      "value": "Storm surge warning"
+    },
+    {
+      "name": "jma_warning_text_storm_surge_advisory",
+      "value": "Storm surge advisory"
+    },
+    {
+      "name": "jma_warning_text_thunderstorm_advisory",
+      "value": "Thunderstorm advisory"
+    },
+    {
+      "name": "jma_warning_text_snow_melting_advisory",
+      "value": "Snow melting advisory"
+    },
+    {
+      "name": "jma_warning_text_dense_fog_advisory",
+      "value": "Dense fog advisory"
+    },
+    {
+      "name": "jma_warning_text_dry_air_advisory",
+      "value": "Dry air advisory"
+    },
+    {
+      "name": "jma_warning_text_avalanche_advisory",
+      "value": "Avalanche advisory"
+    },
+    {
+      "name": "jma_warning_text_low_temperature_advisory",
+      "value": "Low temperature advisory"
+    },
+    {
+      "name": "jma_warning_text_frost_advisory",
+      "value": "Frost advisory"
+    },
+    {
+      "name": "jma_warning_text_ice_accretion_advisory",
+      "value": "Ice accretion advisory"
+    },
+    {
+      "name": "jma_warning_text_snow_accretion_advisory",
+      "value": "Snow accretion advisory"
+    },
+    {
+      "name": "nws_weather_text_freezing_spray",
+      "value": "Freezing spray"
+    },
+    {
+      "name": "nws_weather_text_ice_crystals",
+      "value": "Ice crystals"
+    },
+    {
+      "name": "nws_weather_text_ice_fog",
+      "value": "Ice fog"
+    },
+    {
+      "name": "nws_weather_text_volcanic_ash",
+      "value": "Volcanic ash"
+    },
+    {
+      "name": "nws_weather_text_waterspout",
+      "value": "Waterspout"
+    },
+    {
+      "name": "nws_weather_text_intensity_light",
+      "value": "Light %s"
+    },
+    {
+      "name": "nws_weather_text_intensity_heavy",
+      "value": "Heavy %s"
+    },
+    {
+      "name": "nws_weather_text_coverage_areas_of",
+      "value": "Areas of %s"
+    },
+    {
+      "name": "nws_weather_text_coverage_brief",
+      "value": "Brief %s"
+    },
+    {
+      "name": "nws_weather_text_coverage_chance_of",
+      "value": "Chance of %s"
+    },
+    {
+      "name": "nws_weather_text_coverage_few",
+      "value": "A few %s"
+    },
+    {
+      "name": "nws_weather_text_coverage_frequent",
+      "value": "Frequent %s"
+    },
+    {
+      "name": "nws_weather_text_coverage_intermittent",
+      "value": "Intermittent %s"
+    },
+    {
+      "name": "nws_weather_text_coverage_isolated",
+      "value": "Isolated %s"
+    },
+    {
+      "name": "nws_weather_text_coverage_likely",
+      "value": "%s likely"
+    },
+    {
+      "name": "nws_weather_text_coverage_numerous",
+      "value": "Numerous %s"
+    },
+    {
+      "name": "nws_weather_text_coverage_occasional",
+      "value": "Occasional %s"
+    },
+    {
+      "name": "nws_weather_text_coverage_patchy",
+      "value": "Patchy %s"
+    },
+    {
+      "name": "nws_weather_text_coverage_periods_of",
+      "value": "Periods of %s"
+    },
+    {
+      "name": "nws_weather_text_coverage_scattered",
+      "value": "Scattered %s"
+    },
+    {
+      "name": "nws_weather_text_coverage_slight_chance_of",
+      "value": "Slight chance of %s"
+    },
+    {
+      "name": "nws_weather_text_coverage_widespread",
+      "value": "Widespread %s"
+    },
+    {
+      "name": "nws_weather_text_condition_and_wind",
+      "value": "%1$s and %2$s"
+    },
+    {
+      "name": "nws_weather_text_wind_high_wind",
+      "value": "High Wind"
+    },
+    {
+      "name": "nws_weather_text_wind_very_windy",
+      "value": "Very Windy"
+    },
+    {
+      "name": "nws_weather_text_wind_windy",
+      "value": "Windy"
+    },
+    {
+      "name": "nws_weather_text_wind_breezy",
+      "value": "Breezy"
+    },
+    {
+      "name": "nws_weather_text_condition_with_attribute",
+      "value": "%1$s with %2$s"
+    },
+    {
+      "name": "nws_weather_text_attribute_wind_damaging",
+      "value": "Damaging Wind"
+    },
+    {
+      "name": "nws_weather_text_attribute_flooding",
+      "value": "Flooding"
+    },
+    {
+      "name": "nws_weather_text_attribute_wind_gusty",
+      "value": "Gusty Wind"
+    },
+    {
+      "name": "nws_weather_text_attribute_hail_large",
+      "value": "Large Hail"
+    },
+    {
+      "name": "nws_weather_text_attribute_hail_small",
+      "value": "Small Hail"
+    },
+    {
+      "name": "nws_weather_text_separator_and",
+      "value": " and "
+    },
+    {
+      "name": "veduris_weather_text_fog_drizzle",
+      "value": "Fog drizzle"
+    },
+    {
+      "name": "veduris_weather_text_thunderstorm_light",
+      "value": "Light thunderstorm"
+    },
+    {
+      "name": "fmi_weather_text_ice_pellets_light",
+      "value": "Light ice pellets"
+    },
+    {
+      "name": "fmi_weather_text_ice_pellets_moderate",
+      "value": "Moderate ice pellets"
+    },
+    {
+      "name": "fmi_weather_text_ice_pellets_heavy",
+      "value": "Heavy ice pellets"
+    },
+    {
+      "name": "fmi_weather_text_ice_crystals",
+      "value": "@string/nws_weather_text_ice_crystals"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_cw",
+      "value": "$cw$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_ct",
+      "value": "$ct$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_ctd",
+      "value": "$ctd$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_at",
+      "value": "$at$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_atd",
+      "value": "$atd$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_cwd",
+      "value": "$cwd$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_caqi",
+      "value": "$caqi$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_cuv",
+      "value": "$cuv$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_ch",
+      "value": "$ch$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_cdp",
+      "value": "$cdp$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_cps",
+      "value": "$cps$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_cv",
+      "value": "$cv$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_al",
+      "value": "$al$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_als",
+      "value": "$als$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_l",
+      "value": "$l$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_lat",
+      "value": "$lat$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_lon",
+      "value": "$lon$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_ut",
+      "value": "$ut$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_d",
+      "value": "$d$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_lc",
+      "value": "$lc$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_w",
+      "value": "$w$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_ws",
+      "value": "$ws$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_dd",
+      "value": "$dd$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_hd",
+      "value": "$hd$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_enter",
+      "value": "$enter$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xdw",
+      "value": "$0dw$, $1dw$, …, $4dw$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xnw",
+      "value": "$0nw$, $1nw$, …, $4nw$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xdt",
+      "value": "$0dt$, $1dt$, …, $4dt$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xnt",
+      "value": "$0nt$, $1nt$, …, $4nt$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xdtd",
+      "value": "$0dtd$, $1dtd$, …, $4dtd$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xntd",
+      "value": "$0ntd$, $1ntd$, …, $4ntd$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xdp",
+      "value": "$0dp$, $1dp$, …, $4dp$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xnp",
+      "value": "$0np$, $1np$, …, $4np$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xdwd",
+      "value": "$0dwd$, $1dwd$, …, $4dwd$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xnwd",
+      "value": "$0nwd$, $1nwd$, …, $4nwd$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xaqi",
+      "value": "$0aqi$, $1aqi$, …, $4aqi$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xpis",
+      "value": "$0pis$, $1pis$, …, $4pis$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xsr",
+      "value": "$0sr$, $1sr$, …, $4sr$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xss",
+      "value": "$0ss$, $1ss$, …, $4ss$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xmr",
+      "value": "$0mr$, $1mr$, …, $4mr$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xms",
+      "value": "$0ms$, $1ms$, …, $4ms$"
+    },
+    {
+      "name": "widget_custom_subtitle_keyword_xmp",
+      "value": "$0mp$, $1mp$, …, $4mp$"
+    },
+    {
+      "name": "tag_temperature",
+      "value": "@string/conditions"
+    },
+    {
+      "name": "tag_wind",
+      "value": "@string/wind"
+    },
+    {
+      "name": "tag_precipitation",
+      "value": "@string/precipitation"
+    },
+    {
+      "name": "tag_aqi",
+      "value": "@string/air_quality"
+    },
+    {
+      "name": "tag_uv",
+      "value": "@string/uv_index"
+    },
+    {
+      "name": "tag_feels_like",
+      "value": "@string/temperature_feels_like"
+    },
+    {
+      "name": "tag_humidity_dew_point",
+      "value": "@string/humidity_dew_point"
+    },
+    {
+      "name": "tag_pressure",
+      "value": "@string/pressure"
+    },
+    {
+      "name": "tag_cloud_cover",
+      "value": "@string/cloud_cover"
+    },
+    {
+      "name": "tag_visibility",
+      "value": "@string/visibility"
+    },
+    {
+      "name": "tag_sunshine",
+      "value": "@string/sunshine"
+    },
+    {
+      "name": "null_data_text",
+      "value": "N/A"
+    },
+    {
+      "name": "colon_separator",
+      "value": ":\\u0020"
+    },
+    {
+      "name": "dot_separator",
+      "value": "\\u0020•\\u0020"
+    },
+    {
+      "name": "parenthesis",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "knmi_weather_text_light_rain_heavy_clouds",
+      "value": "Light rain with heavy clouds"
+    },
+    {
+      "name": "knmi_weather_text_moderate_rain_heavy_clouds",
+      "value": "Moderate rain with heavy clouds"
+    },
+    {
+      "name": "knmi_weather_text_heavy_rain_heavy_clouds",
+      "value": "Heavy rain with heavy clouds"
+    },
+    {
+      "name": "knmi_weather_text_drizzle_heavy_clouds",
+      "value": "Drizzle with heavy clouds"
+    },
+    {
+      "name": "knmi_weather_text_drizzle_with_sun",
+      "value": "Drizzle with some sun"
+    },
+    {
+      "name": "knmi_weather_text_thunderstorm_moderate_rain_heavy_clouds",
+      "value": "Thunderstorm with moderate rain and heavy clouds"
+    },
+    {
+      "name": "knmi_weather_text_thunderstorm_moderate_rain_with_sun",
+      "value": "Thunderstorm with moderate rain and some sun"
+    },
+    {
+      "name": "knmi_weather_text_thunderstorm_heavy_rain_sun",
+      "value": "Thunderstorm with heavy rain and some sun"
+    },
+    {
+      "name": "knmi_weather_text_thunderstorm_hail_heavy_clouds",
+      "value": "Thunderstorm with hail and heavy clouds"
+    },
+    {
+      "name": "knmi_weather_text_sunny",
+      "value": "@string/common_weather_text_clear_sky"
+    },
+    {
+      "name": "knmi_weather_text_heavy_clouds",
+      "value": "@string/common_weather_text_cloudy"
+    },
+    {
+      "name": "knmi_weather_text_cloudy_with_sun",
+      "value": "@string/common_weather_text_mostly_cloudy"
+    },
+    {
+      "name": "knmi_weather_text_light_rain_with_sun",
+      "value": "@string/common_weather_text_rain_showers_light"
+    },
+    {
+      "name": "knmi_weather_text_moderate_rain_with_sun",
+      "value": "@string/common_weather_text_rain_showers_moderate"
+    },
+    {
+      "name": "knmi_weather_text_heavy_rain_with_sun",
+      "value": "@string/common_weather_text_rain_showers_heavy"
+    },
+    {
+      "name": "knmi_weather_text_thunderstorm_heavy_rain_heavy_clouds",
+      "value": "Thunderstorm with heavy rain and heavy clouds"
+    },
+    {
+      "name": "knmi_weather_text_thunderstorm_heavy_rain_with_sun",
+      "value": "Thunderstorm with heavy rain and some sun"
+    },
+    {
+      "name": "knmi_weather_text_thunderstorm_hail_with_sun",
+      "value": "Thunderstorm with hail and some sun"
+    },
+    {
+      "name": "knmi_weather_text_winter_rain_thunderstorm_heavy_clouds",
+      "value": "Winter rain with thunderstorm and heavy clouds"
+    },
+    {
+      "name": "knmi_weather_text_winter_rain_thunderstorm_with_sun",
+      "value": "Winter rain with thunderstorm and some sun"
+    },
+    {
+      "name": "knmi_weather_text_snow_thunderstorm_heavy_clouds",
+      "value": "Snow with thunderstorm and heavy clouds"
+    },
+    {
+      "name": "knmi_weather_text_snow_thunderstorm_with_sun",
+      "value": "Snow with thunderstorm and some sun"
+    },
+    {
+      "name": "knmi_weather_text_light_snow_heavy_clouds",
+      "value": "Light snow with heavy clouds"
+    },
+    {
+      "name": "knmi_weather_text_light_snow_with_sun",
+      "value": "Light snow with some sun"
+    },
+    {
+      "name": "knmi_weather_text_moderate_snow_heavy_clouds",
+      "value": "Moderate snow with heavy clouds"
+    },
+    {
+      "name": "knmi_weather_text_moderate_snow_with_sun",
+      "value": "Moderate snow with some sun"
+    },
+    {
+      "name": "knmi_weather_text_heavy_snow_heavy_clouds",
+      "value": "Heavy snow with heavy clouds"
+    },
+    {
+      "name": "knmi_weather_text_heavy_snow_with_sun",
+      "value": "Heavy snow with some sun"
+    },
+    {
+      "name": "knmi_weather_text_wet_snow_with_sun",
+      "value": "Wet snow with some sun"
+    },
+    {
+      "name": "knmi_weather_text_wet_snow_heavy_clouds",
+      "value": "Wet snow with heavy clouds"
+    },
+    {
+      "name": "knmi_weather_text_hail_heavy_clouds",
+      "value": "Hail with heavy clouds"
+    },
+    {
+      "name": "knmi_weather_text_hail_with_sun",
+      "value": "Hail with some sun"
+    },
+    {
+      "name": "knmi_weather_text_slippery_due_to_sleet",
+      "value": "Slipperiness due to sleet"
+    },
+    {
+      "name": "knmi_weather_text_fog",
+      "value": "@string/common_weather_text_fog"
+    },
+    {
+      "name": "brand_name",
+      "value": "No Name Weather"
+    },
+    {
+      "name": "bottom_sheet_behavior",
+      "value": "com.google.android.material.bottomsheet.BottomSheetBehavior"
+    },
+    {
+      "name": "permission_location_reason",
+      "value": "Used to provide location-based services."
+    }
+  ]
+}

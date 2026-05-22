@@ -1,0 +1,20 @@
+{
+  "activeBlocks": [
+    { "id": "block_precipitation_nowcasting", "label": "Precipitation nowcasting", "configurable": false },
+    { "id": "block_daily_forecast",           "label": "Daily forecast",           "configurable": true  },
+    { "id": "block_hourly_forecast",          "label": "Hourly forecast",          "configurable": true  },
+    { "id": "block_precipitation",            "label": "Precipitation",            "configurable": false },
+    { "id": "block_wind",                     "label": "Wind",                     "configurable": false },
+    { "id": "block_air_quality",              "label": "Air quality",              "configurable": false },
+    { "id": "block_pollen",                   "label": "Pollen",                   "configurable": false },
+    { "id": "block_humidity",                 "label": "Humidity",                 "configurable": false },
+    { "id": "block_uv_index",                 "label": "UV index",                 "configurable": false },
+    { "id": "block_visibility",               "label": "Visibility",               "configurable": false },
+    { "id": "block_pressure",                 "label": "Pressure",                 "configurable": false },
+    { "id": "block_sun",                      "label": "Sun",                      "configurable": false },
+    { "id": "block_moon",                     "label": "Moon",                     "configurable": false }
+  ],
+  "disabledBlocks": [
+    { "id": "block_clock", "label": "Clock", "configurable": false }
+  ]
+}
