@@ -1,23 +1,4 @@
-// ====================================================================
 // Page: CardDisplayManageDefaultPage
-// App: BreezyWeather
-// Android baseline:
-//   - D:/OH-Appforge/_doc_screenshots_v2/breezy-weather/L2_1_card_display.png
-//   - D:/OH-Appforge/_doc_screenshots_v2/breezy-weather/L2_1_card_display.xml
-// Layout contract:
-//   - Top bar: back arrow (Text '<-') + "Blocks" title
-//   - Vertical list of active blocks; each row: drag handle (Text '≡') + label +
-//     (optional configure '✎') + delete '✕'
-//   - Bottom area: horizontal chip row of disabled blocks (tap to restore)
-// ====================================================================
-// REFRESH notes:
-//   - Replaced $r('app.media.ic_*') Image refs with Text glyphs (Catima idiom)
-//     so this page can render without resource-file dependencies.
-//   - Mock data matches Android baseline order exactly: Precipitation
-//     nowcasting, Daily forecast, Hourly forecast, Precipitation, Wind,
-//     Air quality, Pollen, Humidity, UV index, Visibility, Pressure, Sun, Moon
-//     with disabled tag "Clock".
-// ====================================================================
 
 import { router } from '@kit.ArkUI';
 import { hilog } from '@kit.PerformanceAnalysisKit';

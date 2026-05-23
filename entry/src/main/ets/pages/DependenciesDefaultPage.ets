@@ -42,7 +42,7 @@ interface AboutLibrariesPayload {
 }
 
 // Fallback list — guarantees the BCM anchor strings render even if the rawfile
-// is unavailable. Verbatim names captured from the original Android view tree.
+// is unavailable.
 const FALLBACK_DEPENDENCIES: DependencyEntry[] = [
   {
     id: 'dep_aboutlibraries_m3',

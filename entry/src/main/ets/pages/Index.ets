@@ -1,17 +1,4 @@
-// ====================================================================
-// Page: Index (BreezyWeather L0 Home — Locations management)
-// Android baseline: D:/OH-Appforge/_doc_screenshots_v2/breezy-weather/L0_home.png
-// Layout contract:
-//   - Top app bar: back ← + center title "Locations" + gear ⚙ (right)
-//   - Empty content area
-//   - Three centered pill buttons:
-//       1. "Add a new location" (filled primary)
-//       2. "Add current location" (outlined, with crosshair glyph)
-//       3. "Add debug location" (outlined, with bug glyph)
-// Navigation:
-//   - Gear ⚙ tap → CardDisplayManageDefaultPage (main-screen settings)
-//   - Add buttons → console.info TODO placeholders
-// ====================================================================
+// Page: Index
 
 import { router } from '@kit.ArkUI';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -40,8 +27,8 @@ struct Index {
         .fontColor('#1F1F1F')
         .layoutWeight(1)
         .textAlign(TextAlign.Center);
-      // Use ⛭ (U+26ED) gear-without-hub: renders as monochrome text glyph,
-      // matching the flat outlined gear in Android baseline (avoids color emoji).
+      // Use ⛭ (U+26ED) gear-without-hub: renders as monochrome text glyph
+      // (avoids color emoji).
       Text('⛭').fontSize(24).fontColor('#1F1F1F').width(48).height(48).textAlign(TextAlign.Center)
         .accessibilityText('Settings — main screen layout')
         .onClick(() => {
@@ -94,9 +81,8 @@ struct Index {
         this.OutlinedPill('◎', 'Add current location', () => {
           console.info('TODO: add current location');
         });
-        // Use ※ (U+203B) reference mark as monochrome text glyph stand-in for
-        // Android's small flat bug icon — avoids the colorful 🪲 emoji that
-        // clashes with the muted indigo palette.
+        // Use ※ (U+203B) reference mark as monochrome text glyph
+        // — avoids the colorful 🪲 emoji that clashes with the muted indigo palette.
         this.OutlinedPill('※', 'Add debug location', () => {
           console.info('TODO: add debug location');
         });
