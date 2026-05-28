@@ -2,9 +2,12 @@
 
 import { router } from '@kit.ArkUI';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+import { preferences } from '@kit.ArkData';
+import { common } from '@kit.AbilityKit';
 import { MockDataSource } from '../common/MockDataSource';
 
 const TAG = 'CardDisplayManageDefaultPage';
+const STORE = 'breezy_blocks';
 
 interface BlockItem {
   id: string;
@@ -21,37 +24,72 @@ interface BlocksFile {
 @Component
 struct CardDisplayManageDefaultPage {
   @State private activeBlocks: BlockItem[] = [];
-
   @State private disabledBlocks: BlockItem[] = [];
+  // master id→item table (every known block), for restore/persist reconstruction
+  private allBlocks: BlockItem[] = [];
+  private dragFromIndex: number = -1;
 
   aboutToAppear(): void {
     this.loadBlocks();
   }
 
+  aboutToDisappear(): void {
+    // Persist current order + membership on leave (spec 场景二/三 整页约束).
+    this.persist();
+  }
+
   private async loadBlocks(): Promise<void> {
     try {
       const data = await MockDataSource.loadJson<BlocksFile>(this, 'mock_blocks.json');
-      this.activeBlocks = data.activeBlocks;
-      this.disabledBlocks = data.disabledBlocks;
-      hilog.info(0x0000, TAG, 'loaded %{public}d active + %{public}d disabled blocks from rawfile',
-        this.activeBlocks.length, this.disabledBlocks.length);
+      this.allBlocks = data.activeBlocks.concat(data.disabledBlocks);
+      const store = await preferences.getPreferences(getContext(this) as common.UIAbilityContext, { name: STORE });
+      const activeCsv = await store.get('active_ids', '') as string;
+      const disabledCsv = await store.get('disabled_ids', '') as string;
+      if (activeCsv.length > 0) {
+        this.activeBlocks = this.rebuild(activeCsv);
+        this.disabledBlocks = this.rebuild(disabledCsv);
+      } else {
+        this.activeBlocks = data.activeBlocks;
+        this.disabledBlocks = data.disabledBlocks;
+      }
     } catch (e) {
       hilog.error(0x0000, TAG, 'load failed: %{public}s', String(e));
-      this.activeBlocks = [];
-      this.disabledBlocks = [];
     }
   }
 
-  private onBackClick(): void {
-    router.back();
+  private rebuild(csv: string): BlockItem[] {
+    const out: BlockItem[] = [];
+    if (csv.length === 0) {
+      return out;
+    }
+    for (const id of csv.split(',')) {
+      for (const b of this.allBlocks) {
+        if (b.id === id) {
+          out.push(b);
+          break;
+        }
+      }
+    }
+    return out;
   }
 
-  private onSortHandlePress(blockId: string): void {
-    hilog.info(0x0000, TAG, 'sort handle pressed: %{public}s', blockId);
+  private async persist(): Promise<void> {
+    try {
+      const store = await preferences.getPreferences(getContext(this) as common.UIAbilityContext, { name: STORE });
+      await store.put('active_ids', this.activeBlocks.map((b: BlockItem) => b.id).join(','));
+      await store.put('disabled_ids', this.disabledBlocks.map((b: BlockItem) => b.id).join(','));
+      await store.flush();
+    } catch (e) {
+      hilog.error(0x0000, TAG, 'persist failed: %{public}s', String(e));
+    }
   }
 
-  private onConfigureClick(blockId: string, label: string): void {
-    hilog.info(0x0000, TAG, 'configure %{public}s', label);
+  private onConfigureClick(blockId: string): void {
+    if (blockId === 'block_daily_forecast') {
+      router.pushUrl({ url: 'pages/DailyTrendDisplayManageDefaultPage' });
+    } else if (blockId === 'block_hourly_forecast') {
+      router.pushUrl({ url: 'pages/HourlyTrendDisplayManageDefaultPage' });
+    }
   }
 
   private onDeleteClick(blockId: string): void {
@@ -61,8 +99,7 @@ struct CardDisplayManageDefaultPage {
     }
     const removed = this.activeBlocks[idx];
     this.activeBlocks = this.activeBlocks.filter((b: BlockItem) => b.id !== blockId);
-    this.disabledBlocks = [...this.disabledBlocks, removed];
-    hilog.info(0x0000, TAG, 'block removed: %{public}s', blockId);
+    this.disabledBlocks = this.disabledBlocks.concat([removed]);
   }
 
   private onTagRestoreClick(blockId: string): void {
@@ -72,8 +109,24 @@ struct CardDisplayManageDefaultPage {
     }
     const restored = this.disabledBlocks[idx];
     this.disabledBlocks = this.disabledBlocks.filter((b: BlockItem) => b.id !== blockId);
-    this.activeBlocks = [...this.activeBlocks, restored];
-    hilog.info(0x0000, TAG, 'block restored: %{public}s', blockId);
+    this.activeBlocks = this.activeBlocks.concat([restored]);   // append to end (场景三 step 3)
+  }
+
+  private reorder(from: number, to: number): void {
+    if (from < 0 || from >= this.activeBlocks.length) {
+      return;
+    }
+    const arr = this.activeBlocks.slice();
+    const moved = arr.splice(from, 1)[0];
+    let dest = to;
+    if (dest < 0) {
+      dest = 0;
+    }
+    if (dest > arr.length) {
+      dest = arr.length;
+    }
+    arr.splice(dest, 0, moved);
+    this.activeBlocks = arr;
   }
 
   @Builder
@@ -82,90 +135,50 @@ struct CardDisplayManageDefaultPage {
       Button({ type: ButtonType.Circle, stateEffect: true }) {
         Text('←').fontSize(22).fontColor('#1F1F1F');
       }
-      .width(40)
-      .height(40)
-      .backgroundColor(Color.Transparent)
-      .id('btn_back')
+      .width(40).height(40).backgroundColor(Color.Transparent)
       .accessibilityText('Back')
-      .onClick(() => this.onBackClick());
+      .onClick(() => router.back());
 
-      Text('Blocks')
-        .fontSize(20)
-        .fontWeight(FontWeight.Medium)
-        .fontColor('#1F1F1F')
-        .margin({ left: 16 })
-        .layoutWeight(1);
+      Text('Blocks').fontSize(20).fontWeight(FontWeight.Medium).fontColor('#1F1F1F')
+        .margin({ left: 16 }).layoutWeight(1);
     }
-    .width('100%')
-    .height(56)
-    .padding({ left: 8, right: 16 })
-    .alignItems(VerticalAlign.Center)
-    .backgroundColor('#FFFFFF');
-  }
-
-  // Returns true iff a block id is currently in activeBlocks (drives conditional
-  // rendering of the per-id inline rows below — preserves delete-restore semantics).
-  private isActive(id: string): boolean {
-    return this.activeBlocks.some((b: BlockItem) => b.id === id);
+    .width('100%').height(56).padding({ left: 8, right: 16 })
+    .alignItems(VerticalAlign.Center).backgroundColor('#FFFFFF');
   }
 
   @Builder
   ActiveBlockRow(block: BlockItem) {
     Row() {
-      Text('≡')
-        .fontSize(22)
-        .fontColor('#888888')
-        .padding(8)
-        .id('item_card_display_sortButton')
-        .accessibilityText('Tap to drag the list items to sort')
-        .onClick(() => this.onSortHandlePress(block.id));
-
-      Text(block.label)
-        .fontSize(16)
-        .fontColor('#1F1F1F')
-        .margin({ left: 16 })
-        .layoutWeight(1)
-        .onClick(() => console.info(`TODO: tap block label ${block.id}`));
-
+      Text('≡').fontSize(22).fontColor('#888888').padding(8)
+        .accessibilityText('Tap to drag the list items to sort');
+      Text(block.label).fontSize(16).fontColor('#1F1F1F').margin({ left: 16 }).layoutWeight(1);
       if (block.configurable) {
-        Text('✎')
-          .fontSize(18)
-          .fontColor('#888888')
-          .padding(8)
-          .margin({ right: 8 })
-          .id('item_card_display_configureBtn')
+        Text('✎').fontSize(18).fontColor('#888888').padding(8).margin({ right: 8 })
           .accessibilityText(`Configure ${block.label}`)
-          .onClick(() => this.onConfigureClick(block.id, block.label));
+          .onClick(() => this.onConfigureClick(block.id));
       }
-
-      Text('✕')
-        .fontSize(18)
-        .fontColor('#888888')
-        .padding(8)
-        .id('item_card_display_deleteBtn')
-        .accessibilityText('Delete this item')
+      Text('✕').fontSize(18).fontColor('#888888').padding(8)
+        .accessibilityText(`Delete ${block.label}`)
         .onClick(() => this.onDeleteClick(block.id));
     }
-    .width('100%')
-    .padding({ left: 16, right: 16, top: 14, bottom: 14 })
-    .alignItems(VerticalAlign.Center)
-    .id('item_card_display_container')
-    .accessibilityText('Tap to drag the list items to sort')
-    .onClick(() => console.info(`TODO: open block container ${block.id}`));
+    .width('100%').padding({ left: 16, right: 16, top: 14, bottom: 14 })
+    .alignItems(VerticalAlign.Center);
+  }
+
+  @Builder
+  DragPreview(block: BlockItem) {
+    Text(block.label).fontSize(16).fontColor('#1F1F1F')
+      .padding(14).backgroundColor('#F0F0F0');
   }
 
   @Builder
   DisabledTagRow(block: BlockItem) {
     Row() {
-      Text(block.label)
-        .fontSize(14)
-        .fontColor('#1F1F1F');
+      Text(block.label).fontSize(14).fontColor('#1F1F1F');
     }
     .padding({ left: 16, right: 16, top: 8, bottom: 8 })
     .margin({ left: 8, right: 8, top: 4, bottom: 4 })
-    .backgroundColor('#EEEEEE')
-    .borderRadius(16)
-    .id('item_tag')
+    .backgroundColor('#EEEEEE').borderRadius(16)
     .accessibilityText(block.label)
     .onClick(() => this.onTagRestoreClick(block.id));
   }
@@ -176,227 +189,27 @@ struct CardDisplayManageDefaultPage {
 
       Column() {
         List() {
-          // Per-id conditional rows: each block has its own explicit click contract
-          // (drag-handle + label + configure[if any] + delete + container), matching
-          // Android's per-row clickable layout. Conditional on activeBlocks state
-          // so delete/restore behaviour is preserved.
-          if (this.isActive('block_precipitation_nowcasting')) {
+          ForEach(this.activeBlocks, (block: BlockItem) => {
             ListItem() {
-              Row() {
-                Text('≡').fontSize(22).fontColor('#888888').padding(8)
-                  .onClick(() => this.onSortHandlePress('block_precipitation_nowcasting'));
-                Text('Precipitation nowcasting').fontSize(16).fontColor('#1F1F1F').margin({ left: 16 }).layoutWeight(1)
-                  .onClick(() => console.info('TODO: tap Precipitation nowcasting'));
-                Text('✕').fontSize(18).fontColor('#888888').padding(8)
-                  .onClick(() => this.onDeleteClick('block_precipitation_nowcasting'));
-              }
-              .width('100%').padding({ left: 16, right: 16, top: 14, bottom: 14 })
-              .alignItems(VerticalAlign.Center)
-              .onClick(() => console.info('TODO: open Precipitation nowcasting'));
+              this.ActiveBlockRow(block);
             }
-          }
-          if (this.isActive('block_daily_forecast')) {
-            ListItem() {
-              Row() {
-                Text('≡').fontSize(22).fontColor('#888888').padding(8)
-                  .onClick(() => this.onSortHandlePress('block_daily_forecast'));
-                Text('Daily forecast').fontSize(16).fontColor('#1F1F1F').margin({ left: 16 }).layoutWeight(1)
-                  .onClick(() => console.info('TODO: tap Daily forecast'));
-                Text('✎').fontSize(18).fontColor('#888888').padding(8).margin({ right: 8 })
-                  .onClick(() => this.onConfigureClick('block_daily_forecast', 'Daily forecast'));
-                Text('✕').fontSize(18).fontColor('#888888').padding(8)
-                  .onClick(() => this.onDeleteClick('block_daily_forecast'));
-              }
-              .width('100%').padding({ left: 16, right: 16, top: 14, bottom: 14 })
-              .alignItems(VerticalAlign.Center)
-              .onClick(() => console.info('TODO: open Daily forecast'));
-            }
-          }
-          if (this.isActive('block_hourly_forecast')) {
-            ListItem() {
-              Row() {
-                Text('≡').fontSize(22).fontColor('#888888').padding(8)
-                  .onClick(() => this.onSortHandlePress('block_hourly_forecast'));
-                Text('Hourly forecast').fontSize(16).fontColor('#1F1F1F').margin({ left: 16 }).layoutWeight(1)
-                  .onClick(() => console.info('TODO: tap Hourly forecast'));
-                Text('✎').fontSize(18).fontColor('#888888').padding(8).margin({ right: 8 })
-                  .onClick(() => this.onConfigureClick('block_hourly_forecast', 'Hourly forecast'));
-                Text('✕').fontSize(18).fontColor('#888888').padding(8)
-                  .onClick(() => this.onDeleteClick('block_hourly_forecast'));
-              }
-              .width('100%').padding({ left: 16, right: 16, top: 14, bottom: 14 })
-              .alignItems(VerticalAlign.Center)
-              .onClick(() => console.info('TODO: open Hourly forecast'));
-            }
-          }
-          if (this.isActive('block_precipitation')) {
-            ListItem() {
-              Row() {
-                Text('≡').fontSize(22).fontColor('#888888').padding(8)
-                  .onClick(() => this.onSortHandlePress('block_precipitation'));
-                Text('Precipitation').fontSize(16).fontColor('#1F1F1F').margin({ left: 16 }).layoutWeight(1)
-                  .onClick(() => console.info('TODO: tap Precipitation'));
-                Text('✕').fontSize(18).fontColor('#888888').padding(8)
-                  .onClick(() => this.onDeleteClick('block_precipitation'));
-              }
-              .width('100%').padding({ left: 16, right: 16, top: 14, bottom: 14 })
-              .alignItems(VerticalAlign.Center)
-              .onClick(() => console.info('TODO: open Precipitation'));
-            }
-          }
-          if (this.isActive('block_wind')) {
-            ListItem() {
-              Row() {
-                Text('≡').fontSize(22).fontColor('#888888').padding(8)
-                  .onClick(() => this.onSortHandlePress('block_wind'));
-                Text('Wind').fontSize(16).fontColor('#1F1F1F').margin({ left: 16 }).layoutWeight(1)
-                  .onClick(() => console.info('TODO: tap Wind'));
-                Text('✕').fontSize(18).fontColor('#888888').padding(8)
-                  .onClick(() => this.onDeleteClick('block_wind'));
-              }
-              .width('100%').padding({ left: 16, right: 16, top: 14, bottom: 14 })
-              .alignItems(VerticalAlign.Center)
-              .onClick(() => console.info('TODO: open Wind'));
-            }
-          }
-          if (this.isActive('block_air_quality')) {
-            ListItem() {
-              Row() {
-                Text('≡').fontSize(22).fontColor('#888888').padding(8)
-                  .onClick(() => this.onSortHandlePress('block_air_quality'));
-                Text('Air quality').fontSize(16).fontColor('#1F1F1F').margin({ left: 16 }).layoutWeight(1)
-                  .onClick(() => console.info('TODO: tap Air quality'));
-                Text('✕').fontSize(18).fontColor('#888888').padding(8)
-                  .onClick(() => this.onDeleteClick('block_air_quality'));
-              }
-              .width('100%').padding({ left: 16, right: 16, top: 14, bottom: 14 })
-              .alignItems(VerticalAlign.Center)
-              .onClick(() => console.info('TODO: open Air quality'));
-            }
-          }
-          if (this.isActive('block_pollen')) {
-            ListItem() {
-              Row() {
-                Text('≡').fontSize(22).fontColor('#888888').padding(8)
-                  .onClick(() => this.onSortHandlePress('block_pollen'));
-                Text('Pollen').fontSize(16).fontColor('#1F1F1F').margin({ left: 16 }).layoutWeight(1)
-                  .onClick(() => console.info('TODO: tap Pollen'));
-                Text('✕').fontSize(18).fontColor('#888888').padding(8)
-                  .onClick(() => this.onDeleteClick('block_pollen'));
-              }
-              .width('100%').padding({ left: 16, right: 16, top: 14, bottom: 14 })
-              .alignItems(VerticalAlign.Center)
-              .onClick(() => console.info('TODO: open Pollen'));
-            }
-          }
-          if (this.isActive('block_humidity')) {
-            ListItem() {
-              Row() {
-                Text('≡').fontSize(22).fontColor('#888888').padding(8)
-                  .onClick(() => this.onSortHandlePress('block_humidity'));
-                Text('Humidity').fontSize(16).fontColor('#1F1F1F').margin({ left: 16 }).layoutWeight(1)
-                  .onClick(() => console.info('TODO: tap Humidity'));
-                Text('✕').fontSize(18).fontColor('#888888').padding(8)
-                  .onClick(() => this.onDeleteClick('block_humidity'));
-              }
-              .width('100%').padding({ left: 16, right: 16, top: 14, bottom: 14 })
-              .alignItems(VerticalAlign.Center)
-              .onClick(() => console.info('TODO: open Humidity'));
-            }
-          }
-          if (this.isActive('block_uv_index')) {
-            ListItem() {
-              Row() {
-                Text('≡').fontSize(22).fontColor('#888888').padding(8)
-                  .onClick(() => this.onSortHandlePress('block_uv_index'));
-                Text('UV index').fontSize(16).fontColor('#1F1F1F').margin({ left: 16 }).layoutWeight(1)
-                  .onClick(() => console.info('TODO: tap UV index'));
-                Text('✕').fontSize(18).fontColor('#888888').padding(8)
-                  .onClick(() => this.onDeleteClick('block_uv_index'));
-              }
-              .width('100%').padding({ left: 16, right: 16, top: 14, bottom: 14 })
-              .alignItems(VerticalAlign.Center)
-              .onClick(() => console.info('TODO: open UV index'));
-            }
-          }
-          if (this.isActive('block_visibility')) {
-            ListItem() {
-              Row() {
-                Text('≡').fontSize(22).fontColor('#888888').padding(8)
-                  .onClick(() => this.onSortHandlePress('block_visibility'));
-                Text('Visibility').fontSize(16).fontColor('#1F1F1F').margin({ left: 16 }).layoutWeight(1)
-                  .onClick(() => console.info('TODO: tap Visibility'));
-                Text('✕').fontSize(18).fontColor('#888888').padding(8)
-                  .onClick(() => this.onDeleteClick('block_visibility'));
-              }
-              .width('100%').padding({ left: 16, right: 16, top: 14, bottom: 14 })
-              .alignItems(VerticalAlign.Center)
-              .onClick(() => console.info('TODO: open Visibility'));
-            }
-          }
-          if (this.isActive('block_pressure')) {
-            ListItem() {
-              Row() {
-                Text('≡').fontSize(22).fontColor('#888888').padding(8)
-                  .onClick(() => this.onSortHandlePress('block_pressure'));
-                Text('Pressure').fontSize(16).fontColor('#1F1F1F').margin({ left: 16 }).layoutWeight(1)
-                  .onClick(() => console.info('TODO: tap Pressure'));
-                Text('✕').fontSize(18).fontColor('#888888').padding(8)
-                  .onClick(() => this.onDeleteClick('block_pressure'));
-              }
-              .width('100%').padding({ left: 16, right: 16, top: 14, bottom: 14 })
-              .alignItems(VerticalAlign.Center)
-              .onClick(() => console.info('TODO: open Pressure'));
-            }
-          }
-          if (this.isActive('block_sun')) {
-            ListItem() {
-              Row() {
-                Text('≡').fontSize(22).fontColor('#888888').padding(8)
-                  .onClick(() => this.onSortHandlePress('block_sun'));
-                Text('Sun').fontSize(16).fontColor('#1F1F1F').margin({ left: 16 }).layoutWeight(1)
-                  .onClick(() => console.info('TODO: tap Sun'));
-                Text('✕').fontSize(18).fontColor('#888888').padding(8)
-                  .onClick(() => this.onDeleteClick('block_sun'));
-              }
-              .width('100%').padding({ left: 16, right: 16, top: 14, bottom: 14 })
-              .alignItems(VerticalAlign.Center)
-              .onClick(() => console.info('TODO: open Sun'));
-            }
-          }
-          if (this.isActive('block_moon')) {
-            ListItem() {
-              Row() {
-                Text('≡').fontSize(22).fontColor('#888888').padding(8)
-                  .onClick(() => this.onSortHandlePress('block_moon'));
-                Text('Moon').fontSize(16).fontColor('#1F1F1F').margin({ left: 16 }).layoutWeight(1)
-                  .onClick(() => console.info('TODO: tap Moon'));
-                Text('✕').fontSize(18).fontColor('#888888').padding(8)
-                  .onClick(() => this.onDeleteClick('block_moon'));
-              }
-              .width('100%').padding({ left: 16, right: 16, top: 14, bottom: 14 })
-              .alignItems(VerticalAlign.Center)
-              .onClick(() => console.info('TODO: open Moon'));
-            }
-          }
+          }, (block: BlockItem) => block.id);
         }
-        .id('recyclerView')
-        .layoutWeight(1)
-        .width('100%')
-        .accessibilityText('Tap to drag the list items to sort')
-        .divider({
-          strokeWidth: 1,
-          color: '#EEEEEE',
-          startMargin: 16,
-          endMargin: 16
+        .layoutWeight(1).width('100%')
+        .divider({ strokeWidth: 1, color: '#EEEEEE', startMargin: 16, endMargin: 16 })
+        .editMode(true)
+        .onItemDragStart((event: ItemDragInfo, itemIndex: number) => {
+          this.dragFromIndex = itemIndex;
+          return this.DragPreview(this.activeBlocks[itemIndex]);
+        })
+        .onItemDrop((event: ItemDragInfo, itemIndex: number, insertIndex: number, isSuccess: boolean) => {
+          if (isSuccess) {
+            this.reorder(this.dragFromIndex, insertIndex);
+          }
         });
 
         if (this.disabledBlocks.length > 0) {
-          Divider()
-            .strokeWidth(1)
-            .color('#EEEEEE')
-            .margin({ top: 8, bottom: 8 });
-
+          Divider().strokeWidth(1).color('#EEEEEE').margin({ top: 8, bottom: 8 });
           List() {
             ForEach(this.disabledBlocks, (block: BlockItem) => {
               ListItem() {
@@ -404,18 +217,11 @@ struct CardDisplayManageDefaultPage {
               }
             }, (block: BlockItem) => block.id);
           }
-          .id('bottomRecyclerView')
-          .listDirection(Axis.Horizontal)
-          .width('100%')
-          .height(64)
-          .padding({ left: 8, right: 8 });
+          .listDirection(Axis.Horizontal).width('100%').height(64).padding({ left: 8, right: 8 });
         }
       }
-      .layoutWeight(1)
-      .width('100%');
+      .layoutWeight(1).width('100%');
     }
-    .width('100%')
-    .height('100%')
-    .backgroundColor('#FFFFFF');
+    .width('100%').height('100%').backgroundColor('#FFFFFF');
   }
 }
