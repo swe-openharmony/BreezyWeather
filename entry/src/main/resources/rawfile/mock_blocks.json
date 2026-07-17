@@ -14,5 +14,7 @@
     { "id": "block_sun",                      "label": "Sun",                      "configurable": false },
     { "id": "block_moon",                     "label": "Moon",                     "configurable": false }
   ],
-  "disabledBlocks": []
+  "disabledBlocks": [
+    { "id": "block_clock", "label": "Clock", "configurable": false }
+  ]
 }
