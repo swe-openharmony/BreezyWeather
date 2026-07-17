@@ -1,0 +1,48 @@
+{
+  "float": [
+    {
+      "name": "widget_current_weather_icon_size",
+      "value": "61vp"
+    },
+    {
+      "name": "widget_standard_weather_icon_size",
+      "value": "52vp"
+    },
+    {
+      "name": "widget_small_weather_icon_size",
+      "value": "39vp"
+    },
+    {
+      "name": "widget_mini_weather_icon_size",
+      "value": "26vp"
+    },
+    {
+      "name": "widget_design_title_text_size",
+      "value": "33fp"
+    },
+    {
+      "name": "widget_large_title_text_size",
+      "value": "22fp"
+    },
+    {
+      "name": "widget_title_text_size",
+      "value": "17fp"
+    },
+    {
+      "name": "widget_subtitle_text_size",
+      "value": "13fp"
+    },
+    {
+      "name": "widget_content_text_size",
+      "value": "15fp"
+    },
+    {
+      "name": "widget_time_text_size",
+      "value": "11fp"
+    },
+    {
+      "name": "widget_aa_text_size",
+      "value": "15vp"
+    }
+  ]
+}

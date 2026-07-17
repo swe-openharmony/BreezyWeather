@@ -1,0 +1,37 @@
+{
+  "discovered": 595,
+  "converted": 331,
+  "unmappable": 230,
+  "failed": 0,
+  "unsatisfied_unique": 38,
+  "top_unsatisfied": [
+    "@string/bottom_sheet_behavior",
+    "@drawable/selectable_item_background",
+    "@dimen/design_snackbar_padding_vertical",
+    "@dimen/design_snackbar_padding_horizontal",
+    "@integer/design_snackbar_text_max_lines",
+    "@dimen/design_snackbar_extra_spacing_horizontal",
+    "@raw/aboutlibraries",
+    "@drawable/weather_clear_",
+    "@drawable/weather_partly_cloudy_",
+    "@drawable/weather_cloudy_",
+    "@drawable/weather_rain_",
+    "@drawable/weather_snow_",
+    "@drawable/weather_wind_",
+    "@drawable/weather_fog_",
+    "@drawable/weather_haze_",
+    "@drawable/weather_sleet_",
+    "@drawable/weather_hail_",
+    "@drawable/weather_thunder_",
+    "@drawable/weather_thunderstorm_",
+    "@drawable/shortcuts_clear_"
+  ],
+  "real_unsatisfied": 3,
+  "wildcard_suppressed": 24,
+  "recovered_from_apk": 11,
+  "top_real_unsatisfied": [
+    "@drawable/selectable_item_background",
+    "@color/material_on_primary_emphasis_medium",
+    "@drawable/selectable_item_background_borderless"
+  ]
+}

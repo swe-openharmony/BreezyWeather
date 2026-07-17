@@ -1,0 +1,25 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/MainDefaultPage",
+    "pages/SearchDefaultPage",
+    "pages/SettingsDefaultPage",
+    "pages/SettingsAppearancePage",
+    "pages/SettingsBackgroundUpdatesPage",
+    "pages/SettingsMainScreenPage",
+    "pages/SettingsNotificationsPage",
+    "pages/SettingsDebugPage",
+    "pages/SettingsLocationPage",
+    "pages/SettingsWeatherSourcesPage",
+    "pages/SettingsWidgetsModulesPage",
+    "pages/SettingsUnitPage",
+    "pages/WorkerInfoDefaultPage",
+    "pages/DailyTrendDisplayManageDefaultPage",
+    "pages/AboutDefaultPage",
+    "pages/HourlyTrendDisplayManageDefaultPage",
+    "pages/PreviewIconDefaultPage",
+    "pages/CardDisplayManageDefaultPage",
+    "pages/PrivacyPolicyDefaultPage",
+    "pages/DependenciesDefaultPage"
+  ]
+}

@@ -1,0 +1,5 @@
+> hvigor [31mERROR: 00304004 Not Found[31m
+Error Message: Hvigor config file D:\HomeTrans\spec_to_app\harmony\opus-4.7\BreezyWeather\hvigor\hvigor-config.json5 does not exist.[31m
+
+* Try the following: [31m
+  > Check whether the hvigor-config.json5 file exists.[39m

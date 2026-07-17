@@ -1,0 +1,17 @@
+{
+  "plural": [
+    {
+      "name": "notification_update_error",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d update failed"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d updates failed"
+        }
+      ]
+    }
+  ]
+}

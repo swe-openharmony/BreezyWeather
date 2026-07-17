@@ -1,0 +1,1115 @@
+{
+  "strarray": [
+    {
+      "name": "dark_modes",
+      "value": [
+        {
+          "value": "@string/settings_follow_system"
+        },
+        {
+          "value": "@string/settings_color_light"
+        },
+        {
+          "value": "@string/settings_color_dark"
+        }
+      ]
+    },
+    {
+      "name": "dark_mode_values",
+      "value": [
+        {
+          "value": "system"
+        },
+        {
+          "value": "light"
+        },
+        {
+          "value": "dark"
+        }
+      ]
+    },
+    {
+      "name": "dark_modes_location",
+      "value": [
+        {
+          "value": "@string/settings_appearance_dark_mode_locations_day_night"
+        },
+        {
+          "value": "@string/settings_appearance_dark_mode_locations_dark"
+        }
+      ]
+    },
+    {
+      "name": "dark_mode_location_values",
+      "value": [
+        {
+          "value": "day_night"
+        },
+        {
+          "value": "dark"
+        }
+      ]
+    },
+    {
+      "name": "automatic_refresh_rates",
+      "value": [
+        {
+          "value": "@string/settings_background_updates_refresh_never"
+        },
+        {
+          "value": "30 min"
+        },
+        {
+          "value": "1 hr"
+        },
+        {
+          "value": "1 hr and 30 min"
+        },
+        {
+          "value": "2 hr"
+        },
+        {
+          "value": "3 hr"
+        },
+        {
+          "value": "6 hr"
+        },
+        {
+          "value": "12 hr"
+        },
+        {
+          "value": "24 hr"
+        }
+      ]
+    },
+    {
+      "name": "automatic_refresh_rate_values",
+      "value": [
+        {
+          "value": "never"
+        },
+        {
+          "value": "0:30"
+        },
+        {
+          "value": "1:00"
+        },
+        {
+          "value": "1:30"
+        },
+        {
+          "value": "2:00"
+        },
+        {
+          "value": "3:00"
+        },
+        {
+          "value": "6:00"
+        },
+        {
+          "value": "12:00"
+        },
+        {
+          "value": "24:00"
+        }
+      ]
+    },
+    {
+      "name": "week_icon_modes",
+      "value": [
+        {
+          "value": "@string/settings_color_day_night"
+        },
+        {
+          "value": "@string/settings_color_day_always"
+        },
+        {
+          "value": "@string/settings_color_night_always"
+        }
+      ]
+    },
+    {
+      "name": "week_icon_mode_values",
+      "value": [
+        {
+          "value": "auto"
+        },
+        {
+          "value": "day"
+        },
+        {
+          "value": "night"
+        }
+      ]
+    },
+    {
+      "name": "notification_styles",
+      "value": [
+        {
+          "value": "@string/notification_style_native"
+        },
+        {
+          "value": "@string/notification_style_cities"
+        },
+        {
+          "value": "@string/daily_forecast"
+        },
+        {
+          "value": "@string/hourly_forecast"
+        }
+      ]
+    },
+    {
+      "name": "notification_style_values",
+      "value": [
+        {
+          "value": "native"
+        },
+        {
+          "value": "cities"
+        },
+        {
+          "value": "daily"
+        },
+        {
+          "value": "hourly"
+        }
+      ]
+    },
+    {
+      "name": "notification_text_colors",
+      "value": [
+        {
+          "value": "@string/settings_color_dark"
+        },
+        {
+          "value": "@string/settings_color_grey"
+        },
+        {
+          "value": "@string/settings_color_light"
+        }
+      ]
+    },
+    {
+      "name": "notification_text_color_values",
+      "value": [
+        {
+          "value": "dark"
+        },
+        {
+          "value": "grey"
+        },
+        {
+          "value": "light"
+        }
+      ]
+    },
+    {
+      "name": "widget_styles",
+      "value": [
+        {
+          "value": "@string/widget_style_rectangle"
+        },
+        {
+          "value": "@string/widget_style_symmetry"
+        },
+        {
+          "value": "@string/widget_style_tile"
+        },
+        {
+          "value": "@string/widget_style_mini"
+        },
+        {
+          "value": "@string/widget_style_nano"
+        },
+        {
+          "value": "@string/widget_style_pixel"
+        },
+        {
+          "value": "@string/widget_style_vertical"
+        },
+        {
+          "value": "@string/widget_style_oreo"
+        },
+        {
+          "value": "@string/widget_style_temperature"
+        }
+      ]
+    },
+    {
+      "name": "widget_style_values",
+      "value": [
+        {
+          "value": "rectangle"
+        },
+        {
+          "value": "symmetry"
+        },
+        {
+          "value": "tile"
+        },
+        {
+          "value": "mini"
+        },
+        {
+          "value": "nano"
+        },
+        {
+          "value": "pixel"
+        },
+        {
+          "value": "vertical"
+        },
+        {
+          "value": "oreo"
+        },
+        {
+          "value": "temp"
+        }
+      ]
+    },
+    {
+      "name": "widget_week_styles",
+      "value": [
+        {
+          "value": "@string/widget_week_style_5_days"
+        },
+        {
+          "value": "@string/widget_week_style_3_days"
+        }
+      ]
+    },
+    {
+      "name": "widget_week_style_values",
+      "value": [
+        {
+          "value": "5_days"
+        },
+        {
+          "value": "3_days"
+        }
+      ]
+    },
+    {
+      "name": "widget_subtitle_data",
+      "value": [
+        {
+          "value": "@string/widget_subtitle_data_time"
+        },
+        {
+          "value": "@string/widget_subtitle_data_aqi"
+        },
+        {
+          "value": "@string/widget_subtitle_data_wind"
+        },
+        {
+          "value": "@string/widget_subtitle_data_feels_like"
+        },
+        {
+          "value": "@string/widget_subtitle_data_alternate_calendar"
+        },
+        {
+          "value": "@string/widget_subtitle_data_custom"
+        }
+      ]
+    },
+    {
+      "name": "widget_subtitle_data_values",
+      "value": [
+        {
+          "value": "time"
+        },
+        {
+          "value": "aqi"
+        },
+        {
+          "value": "wind"
+        },
+        {
+          "value": "feels_like"
+        },
+        {
+          "value": "lunar"
+        },
+        {
+          "value": "custom"
+        }
+      ]
+    },
+    {
+      "name": "widget_clock_fonts",
+      "value": [
+        {
+          "value": "@string/widget_clock_font_sans_serif_light"
+        },
+        {
+          "value": "@string/widget_clock_font_sans_serif"
+        },
+        {
+          "value": "@string/widget_clock_font_sans_serif_black"
+        },
+        {
+          "value": "@string/widget_clock_font_analog"
+        }
+      ]
+    },
+    {
+      "name": "widget_clock_font_values",
+      "value": [
+        {
+          "value": "light"
+        },
+        {
+          "value": "normal"
+        },
+        {
+          "value": "black"
+        },
+        {
+          "value": "analog"
+        }
+      ]
+    },
+    {
+      "name": "widget_card_styles",
+      "value": [
+        {
+          "value": "@string/settings_none"
+        },
+        {
+          "value": "@string/settings_color_app"
+        },
+        {
+          "value": "@string/settings_color_light"
+        },
+        {
+          "value": "@string/settings_color_dark"
+        }
+      ]
+    },
+    {
+      "name": "widget_card_style_values",
+      "value": [
+        {
+          "value": "none"
+        },
+        {
+          "value": "auto"
+        },
+        {
+          "value": "light"
+        },
+        {
+          "value": "dark"
+        }
+      ]
+    },
+    {
+      "name": "widget_text_colors",
+      "value": [
+        {
+          "value": "@string/settings_color_light"
+        },
+        {
+          "value": "@string/settings_color_dark"
+        },
+        {
+          "value": "@string/settings_automatic"
+        }
+      ]
+    },
+    {
+      "name": "widget_text_color_values",
+      "value": [
+        {
+          "value": "light"
+        },
+        {
+          "value": "dark"
+        },
+        {
+          "value": "auto"
+        }
+      ]
+    },
+    {
+      "name": "background_animation",
+      "value": [
+        {
+          "value": "@string/settings_follow_system"
+        },
+        {
+          "value": "@string/settings_main_background_animation_enabled"
+        },
+        {
+          "value": "@string/settings_main_background_animation_disabled"
+        }
+      ]
+    },
+    {
+      "name": "background_animation_values",
+      "value": [
+        {
+          "value": "system"
+        },
+        {
+          "value": "enabled"
+        },
+        {
+          "value": "disabled"
+        }
+      ]
+    },
+    {
+      "name": "live_wallpaper_weather_kinds",
+      "value": [
+        {
+          "value": "@string/settings_automatic"
+        },
+        {
+          "value": "@string/weather_kind_clear"
+        },
+        {
+          "value": "@string/weather_kind_partly_cloudy"
+        },
+        {
+          "value": "@string/weather_kind_cloudy"
+        },
+        {
+          "value": "@string/weather_kind_rain"
+        },
+        {
+          "value": "@string/weather_kind_snow"
+        },
+        {
+          "value": "@string/weather_kind_sleet"
+        },
+        {
+          "value": "@string/weather_kind_hail"
+        },
+        {
+          "value": "@string/weather_kind_fog"
+        },
+        {
+          "value": "@string/weather_kind_haze"
+        },
+        {
+          "value": "@string/weather_kind_thunder"
+        },
+        {
+          "value": "@string/weather_kind_thunderstorm"
+        },
+        {
+          "value": "@string/weather_kind_wind"
+        }
+      ]
+    },
+    {
+      "name": "live_wallpaper_weather_kind_values",
+      "value": [
+        {
+          "value": "auto"
+        },
+        {
+          "value": "CLEAR"
+        },
+        {
+          "value": "PARTLY_CLOUDY"
+        },
+        {
+          "value": "CLOUDY"
+        },
+        {
+          "value": "RAIN"
+        },
+        {
+          "value": "SNOW"
+        },
+        {
+          "value": "SLEET"
+        },
+        {
+          "value": "HAIL"
+        },
+        {
+          "value": "FOG"
+        },
+        {
+          "value": "HAZE"
+        },
+        {
+          "value": "THUNDER"
+        },
+        {
+          "value": "THUNDERSTORM"
+        },
+        {
+          "value": "WIND"
+        }
+      ]
+    },
+    {
+      "name": "live_wallpaper_day_night_types",
+      "value": [
+        {
+          "value": "@string/settings_automatic"
+        },
+        {
+          "value": "@string/settings_color_day_always"
+        },
+        {
+          "value": "@string/settings_color_night_always"
+        }
+      ]
+    },
+    {
+      "name": "live_wallpaper_day_night_type_values",
+      "value": [
+        {
+          "value": "auto"
+        },
+        {
+          "value": "day"
+        },
+        {
+          "value": "night"
+        }
+      ]
+    },
+    {
+      "name": "accu_preference_portal",
+      "value": [
+        {
+          "value": "@string/weather_source_accu_preference_portal_developer"
+        },
+        {
+          "value": "@string/weather_source_accu_preference_portal_enterprise"
+        }
+      ]
+    },
+    {
+      "name": "accu_preference_portal_values",
+      "value": [
+        {
+          "value": "developer"
+        },
+        {
+          "value": "enterprise"
+        }
+      ]
+    },
+    {
+      "name": "accu_preference_days",
+      "value": [
+        {
+          "value": "@string/weather_source_accu_preference_days_1"
+        },
+        {
+          "value": "@string/weather_source_accu_preference_days_5"
+        },
+        {
+          "value": "@string/weather_source_accu_preference_days_10"
+        },
+        {
+          "value": "@string/weather_source_accu_preference_days_15"
+        }
+      ]
+    },
+    {
+      "name": "accu_preference_day_values",
+      "value": [
+        {
+          "value": "1"
+        },
+        {
+          "value": "5"
+        },
+        {
+          "value": "10"
+        },
+        {
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "name": "accu_preference_hours",
+      "value": [
+        {
+          "value": "@string/weather_source_accu_preference_hours_1"
+        },
+        {
+          "value": "@string/weather_source_accu_preference_hours_12"
+        },
+        {
+          "value": "@string/weather_source_accu_preference_hours_24"
+        },
+        {
+          "value": "@string/weather_source_accu_preference_hours_72"
+        },
+        {
+          "value": "@string/weather_source_accu_preference_hours_120"
+        },
+        {
+          "value": "@string/weather_source_accu_preference_hours_240"
+        }
+      ]
+    },
+    {
+      "name": "accu_preference_hour_values",
+      "value": [
+        {
+          "value": "1"
+        },
+        {
+          "value": "12"
+        },
+        {
+          "value": "24"
+        },
+        {
+          "value": "72"
+        },
+        {
+          "value": "120"
+        },
+        {
+          "value": "240"
+        }
+      ]
+    },
+    {
+      "name": "open_meteo_weather_models",
+      "value": [
+        {
+          "value": "Best match"
+        },
+        {
+          "value": "ECMWF IFS HRES 9 km"
+        },
+        {
+          "value": "ECMWF IFS 0.25°"
+        },
+        {
+          "value": "ECMWF AIFS 0.25° Single"
+        },
+        {
+          "value": "CMA GRAPES Global"
+        },
+        {
+          "value": "BOM ACCESS Global"
+        },
+        {
+          "value": "NCEP GFS Seamless"
+        },
+        {
+          "value": "NCEP GFS Global 0.11° / 0.25°"
+        },
+        {
+          "value": "NCEP HRRR U.S. Conus"
+        },
+        {
+          "value": "NCEP NBM U.S. Conus"
+        },
+        {
+          "value": "NCEP NAM U.S. Conus"
+        },
+        {
+          "value": "GFS GraphCast"
+        },
+        {
+          "value": "JMA Seamless"
+        },
+        {
+          "value": "JMA MSM"
+        },
+        {
+          "value": "JMA GSM"
+        },
+        {
+          "value": "KMA Seamless"
+        },
+        {
+          "value": "KMA LDPS"
+        },
+        {
+          "value": "KMA GDPS"
+        },
+        {
+          "value": "DWD ICON Seamless"
+        },
+        {
+          "value": "DWD ICON Global"
+        },
+        {
+          "value": "DWD ICON EU"
+        },
+        {
+          "value": "DWD ICON D2"
+        },
+        {
+          "value": "GEM Seamless"
+        },
+        {
+          "value": "GEM Global"
+        },
+        {
+          "value": "GEM Regional"
+        },
+        {
+          "value": "GEM HRDPS Continental"
+        },
+        {
+          "value": "Météo-France Seamless"
+        },
+        {
+          "value": "Météo-France ARPEGE World"
+        },
+        {
+          "value": "Météo-France ARPEGE Europe"
+        },
+        {
+          "value": "Météo-France AROME France"
+        },
+        {
+          "value": "Météo-France AROME France HD"
+        },
+        {
+          "value": "ItaliaMeteo ARPAE ICON 2I"
+        },
+        {
+          "value": "MET Norway Nordic (with ECMWF) Seamless"
+        },
+        {
+          "value": "MET Norway Nordic"
+        },
+        {
+          "value": "KNMI (with ECMWF) Seamless"
+        },
+        {
+          "value": "KNMI HARMONIE-AROME Europe"
+        },
+        {
+          "value": "KNMI HARMONIE-AROME Netherlands"
+        },
+        {
+          "value": "DMI (with ECMWF) Seamless"
+        },
+        {
+          "value": "DMI HARMONIE-AROME Europe"
+        },
+        {
+          "value": "UK Met Office Seamless"
+        },
+        {
+          "value": "UK Met Office Global 10 km"
+        },
+        {
+          "value": "UK Met Office UK 2 km"
+        },
+        {
+          "value": "MeteoSwiss ICON Seamless"
+        },
+        {
+          "value": "MeteoSwiss ICON CH1"
+        },
+        {
+          "value": "MeteoSwiss ICON CH2"
+        }
+      ]
+    },
+    {
+      "name": "open_meteo_weather_models_values",
+      "value": [
+        {
+          "value": "best_match"
+        },
+        {
+          "value": "ecmwf_ifs"
+        },
+        {
+          "value": "ecmwf_ifs025"
+        },
+        {
+          "value": "ecmwf_aifs025_single"
+        },
+        {
+          "value": "cma_grapes_global"
+        },
+        {
+          "value": "bom_access_global"
+        },
+        {
+          "value": "gfs_seamless"
+        },
+        {
+          "value": "gfs_global"
+        },
+        {
+          "value": "gfs_hrrr"
+        },
+        {
+          "value": "ncep_nbm_conus"
+        },
+        {
+          "value": "ncep_nam_conus"
+        },
+        {
+          "value": "gfs_graphcast025"
+        },
+        {
+          "value": "jma_seamless"
+        },
+        {
+          "value": "jma_msm"
+        },
+        {
+          "value": "jma_gsm"
+        },
+        {
+          "value": "kma_seamless"
+        },
+        {
+          "value": "kma_ldps"
+        },
+        {
+          "value": "kma_gdps"
+        },
+        {
+          "value": "icon_seamless"
+        },
+        {
+          "value": "icon_global"
+        },
+        {
+          "value": "icon_eu"
+        },
+        {
+          "value": "icon_d2"
+        },
+        {
+          "value": "gem_seamless"
+        },
+        {
+          "value": "gem_global"
+        },
+        {
+          "value": "gem_regional"
+        },
+        {
+          "value": "gem_hrdps_continental"
+        },
+        {
+          "value": "meteofrance_seamless"
+        },
+        {
+          "value": "meteofrance_arpege_world"
+        },
+        {
+          "value": "meteofrance_arpege_europe"
+        },
+        {
+          "value": "meteofrance_arome_france"
+        },
+        {
+          "value": "meteofrance_arome_france_hd"
+        },
+        {
+          "value": "italia_meteo_arpae_icon_2i"
+        },
+        {
+          "value": "metno_seamless"
+        },
+        {
+          "value": "metno_nordic"
+        },
+        {
+          "value": "knmi_seamless"
+        },
+        {
+          "value": "knmi_harmonie_arome_europe"
+        },
+        {
+          "value": "knmi_harmonie_arome_netherlands"
+        },
+        {
+          "value": "dmi_seamless"
+        },
+        {
+          "value": "dmi_harmonie_arome_europe"
+        },
+        {
+          "value": "ukmo_seamless"
+        },
+        {
+          "value": "ukmo_global_deterministic_10km"
+        },
+        {
+          "value": "ukmo_uk_deterministic_2km"
+        },
+        {
+          "value": "meteoswiss_icon_seamless"
+        },
+        {
+          "value": "meteoswiss_icon_ch1"
+        },
+        {
+          "value": "meteoswiss_icon_ch2"
+        }
+      ]
+    },
+    {
+      "name": "wind_strength_descriptions",
+      "value": [
+        {
+          "value": "@string/wind_strength_0"
+        },
+        {
+          "value": "@string/wind_strength_1"
+        },
+        {
+          "value": "@string/wind_strength_2"
+        },
+        {
+          "value": "@string/wind_strength_3"
+        },
+        {
+          "value": "@string/wind_strength_4"
+        },
+        {
+          "value": "@string/wind_strength_5"
+        },
+        {
+          "value": "@string/wind_strength_6"
+        },
+        {
+          "value": "@string/wind_strength_7"
+        },
+        {
+          "value": "@string/wind_strength_8"
+        },
+        {
+          "value": "@string/wind_strength_9"
+        },
+        {
+          "value": "@string/wind_strength_10"
+        },
+        {
+          "value": "@string/wind_strength_11"
+        },
+        {
+          "value": "@string/wind_strength_12"
+        }
+      ]
+    },
+    {
+      "name": "air_quality_levels",
+      "value": [
+        {
+          "value": "@string/air_quality_level_1"
+        },
+        {
+          "value": "@string/air_quality_level_2"
+        },
+        {
+          "value": "@string/air_quality_level_3"
+        },
+        {
+          "value": "@string/air_quality_level_4"
+        },
+        {
+          "value": "@string/air_quality_level_5"
+        },
+        {
+          "value": "@string/air_quality_level_6"
+        }
+      ]
+    },
+    {
+      "name": "air_quality_level_descriptions",
+      "value": [
+        {
+          "value": "@string/air_quality_level_1_description"
+        },
+        {
+          "value": "@string/air_quality_level_2_description"
+        },
+        {
+          "value": "@string/air_quality_level_3_description"
+        },
+        {
+          "value": "@string/air_quality_level_4_description"
+        },
+        {
+          "value": "@string/air_quality_level_5_description"
+        },
+        {
+          "value": "@string/air_quality_level_6_description"
+        }
+      ]
+    },
+    {
+      "name": "air_quality_level_harmless_exposures",
+      "value": [
+        {
+          "value": "@string/air_quality_level_1_harmless_exposure"
+        },
+        {
+          "value": "@string/air_quality_level_2_harmless_exposure"
+        },
+        {
+          "value": "@string/air_quality_level_3_harmless_exposure"
+        },
+        {
+          "value": "@string/air_quality_level_4_harmless_exposure"
+        },
+        {
+          "value": "@string/air_quality_level_5_harmless_exposure"
+        },
+        {
+          "value": "@string/air_quality_level_6_harmless_exposure"
+        }
+      ]
+    },
+    {
+      "name": "pollen_levels",
+      "value": [
+        {
+          "value": "@string/pollen_level_1"
+        },
+        {
+          "value": "@string/pollen_level_2"
+        },
+        {
+          "value": "@string/pollen_level_3"
+        },
+        {
+          "value": "@string/pollen_level_4"
+        },
+        {
+          "value": "@string/pollen_level_5"
+        }
+      ]
+    },
+    {
+      "name": "pollen_polleninfo_levels",
+      "value": [
+        {
+          "value": "@string/pollen_level_0"
+        },
+        {
+          "value": "@string/pollen_level_2"
+        },
+        {
+          "value": "@string/pollen_level_3"
+        },
+        {
+          "value": "@string/pollen_level_4"
+        },
+        {
+          "value": "@string/pollen_level_5"
+        }
+      ]
+    }
+  ]
+}
